@@ -2,7 +2,23 @@
 
 고객과 장비 모델마다 옵션이 늘어날 때, 공통 아키텍처와 재사용 자산을 만들고 여러 제품을 계속 개발·유지하는 방법을 다루는 CMU SEI 강의입니다. 회사 보고에서는 이 자료를 활용해 **무엇을 공통으로 관리할지**, **어디에서 고객별 차이를 허용할지**, **어떤 비용과 성과를 비교할지** 설명할 수 있습니다.
 
-[대표 슬라이드](#대표-슬라이드) · [온라인 미리보기](#온라인-미리보기) · [검색용 한국어 전문 Markdown (513쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/software-product-lines-ko/raw/refs/heads/main/software-product-lines-ko.pdf)
+[영상 강의](#영상-강의) · [대표 슬라이드](#대표-슬라이드) · [온라인 미리보기](#온라인-미리보기) · [검색용 한국어 전문 Markdown (513쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/software-product-lines-ko/raw/refs/heads/main/software-product-lines-ko.pdf)
+
+## 영상 강의
+
+이 번역본과 함께 볼 수 있는 CMU SEI 공식 강의입니다. [YouTube 전체 재생목록](https://www.youtube.com/playlist?list=PLSNlEg26NNpx3qQa41eOUC3juvFOsSsEB) · [SEI 공식 모듈별 목차](https://sei.cmu.edu/library/software-product-lines-curriculum/#video)
+
+| 먼저 볼 영상 | 다루는 내용 |
+| --- | --- |
+| [Module 1 · 강좌 소개](https://www.youtube.com/watch?v=v80B-zLowEo&list=PLSNlEg26NNpx3qQa41eOUC3juvFOsSsEB) | 강좌의 범위와 구성 |
+| [Module 2 · 기본 개념과 용어](https://www.youtube.com/watch?v=IZPZXDGYPy0) | 제품라인의 기본 개념 |
+| [Module 4 · 핵심 자산 개발](https://www.youtube.com/watch?v=tOuMFfIK8l4) | 여러 제품에 공통으로 사용하는 핵심 자산을 개발하는 방법 |
+| [Module 9 · Cummins 제품라인 도입](https://www.youtube.com/watch?v=WeXzAUITMuI) | 디젤 엔진 제어 소프트웨어 제품라인 도입 사례 |
+
+### 관련 공개 강의
+
+- TU Braunschweig·University of Bern·University of Magdeburg 연구진의 공개 강의입니다. 강의 영상, 슬라이드와 연습 문제가 제공됩니다. [Course on Software Product Lines 재생목록](https://www.youtube.com/playlist?list=PL4hJhdKDPIxha8So7muX2zfNUU8NBoiu3) · [강의 자료 저장소](https://github.com/TUBS-ISF/Course-on-Software-Product-Lines)
+- Chalmers·University of Gothenburg 강의의 피처 모델 분석 영상입니다. 강의 페이지에 가변성 구현 자료와 동적 가변성 실습도 있습니다. [Feature Model Analysis 영상](https://www.youtube.com/watch?v=qgjPcjSLfG8) · [TDA 594 / DIT 593 강의 페이지](https://greg4cr.github.io/courses/fall21tda594/index.html)
 
 ## 보고 준비를 위해 먼저 볼 쪽
 
