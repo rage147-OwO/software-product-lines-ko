@@ -2,7 +2,7 @@
 
 Carnegie Mellon University Software Engineering Institute(CMU SEI)의 교육자료를 한국어로 번역한 PDF입니다. 하나의 공통 자산을 바탕으로 여러 제품 사양을 개발하고 관리하는 방법을 다룹니다.
 
-[한국어 번역 PDF (513쪽)](./software-product-lines-ko.pdf)
+[한국어 번역 PDF (513쪽)](./software-product-lines-ko.pdf) · [한국어 전문 Markdown (513쪽)](./full-text-ko.md)
 
 ## 먼저 볼 쪽
 
