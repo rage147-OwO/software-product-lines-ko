@@ -2,7 +2,7 @@
 
 고객과 장비 모델마다 옵션이 늘어날 때, 공통 아키텍처와 재사용 자산을 만들고 여러 제품을 계속 개발·유지하는 방법을 다루는 CMU SEI 강의입니다. 회사 보고에서는 이 자료를 활용해 **무엇을 공통으로 관리할지**, **어디에서 고객별 차이를 허용할지**, **어떤 비용과 성과를 비교할지** 설명할 수 있습니다.
 
-[온라인 미리보기](#온라인-미리보기) · [검색용 한국어 전문 Markdown (513쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/software-product-lines-ko/raw/refs/heads/main/software-product-lines-ko.pdf)
+[대표 슬라이드](#대표-슬라이드) · [온라인 미리보기](#온라인-미리보기) · [검색용 한국어 전문 Markdown (513쪽)](./full-text-ko.md) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/software-product-lines-ko/raw/refs/heads/main/software-product-lines-ko.pdf)
 
 ## 보고 준비를 위해 먼저 볼 쪽
 
@@ -14,6 +14,19 @@
 | [85쪽](./preview/071-104-essential-activities.md#p085)–[88쪽](./preview/071-104-essential-activities.md#p088) | 제품라인 범위, 핵심 자산 기반, 제품별 생산 계획을 설명합니다. | 옵션 정의, 호환성 규칙, 시험 항목을 어느 자산에 두고 누가 유지할 것인가? |
 | [143쪽](./preview/113-160-engineering.md#p143) | 제품라인 아키텍처를 정의하는 실무와 적용 사례입니다. | 공통 제어 흐름에서 가변 동작을 어떤 인터페이스로 붙일 것인가? |
 | [302쪽](./preview/292-311-cummins-results.md#p302) | Cummins의 정량 결과와 도입 후 교훈입니다. | 시범 적용 전후에 비교할 공수, 통합 시간, 재검증 범위를 어떻게 기록할 것인가? |
+
+## 대표 슬라이드
+
+이미지를 누르면 해당 쪽의 본문과 큰 이미지를 볼 수 있습니다.
+
+| 제품라인 개념과 운영 | 사례와 적용 |
+| --- | --- |
+| [![소프트웨어 제품라인의 정의](./pages/036.webp)](./preview/015-050-concepts.md#p036)<br>**36쪽 · 제품라인의 정의** | [![Cummins 디젤 엔진 제어 시스템 사례](./pages/029.webp)](./preview/015-050-concepts.md#p029)<br>**29쪽 · Cummins 디젤 엔진 제어 사례** |
+| [![제품 수에 따른 누적 비용과 손익분기점 그래프](./pages/068.webp)](./preview/051-070-economics.md#p068)<br>**68쪽 · 도입 비용과 손익분기점** | [![Cummins 제품라인의 정량 성과](./pages/302.webp)](./preview/292-311-cummins-results.md#p302)<br>**302쪽 · Cummins 도입 성과** |
+| [![제품라인의 세 가지 필수 활동](./pages/078.webp)](./preview/071-104-essential-activities.md#p078)<br>**78쪽 · 핵심 자산 개발, 제품 개발, 관리** | [![제품라인 아키텍처 요구사항 정의의 적용 예](./pages/143.webp)](./preview/113-160-engineering.md#p143)<br>**143쪽 · 아키텍처 요구사항 도출 예** |
+| [![제품라인의 핵심 자산 기반](./pages/086.webp)](./preview/071-104-essential-activities.md#p086)<br>**86쪽 · 공통 핵심 자산의 범위** | [![개인용 오디오 시스템의 속성과 제품 매트릭스](./pages/175.webp)](./preview/161-202-technical-management.md#p175)<br>**175쪽 · 속성·제품 매트릭스로 범위 정의** |
+| [![핵심 자산을 활용한 제품 개발 과정](./pages/093.webp)](./preview/071-104-essential-activities.md#p093)<br>**93쪽 · 핵심 자산에서 제품을 만드는 과정** | [![제어 채널 툴킷 아키텍처의 변형 지원](./pages/352.webp)](./preview/342-374-cct-engineering.md#p352)<br>**352쪽 · 제어 채널 툴킷의 변이 지원** |
+| [![제품라인 채택 로드맵에서 고려할 변형](./pages/486.webp)](./preview/480-495-adoption-roadmap.md#p486)<br>**486쪽 · 조직의 도입 로드맵** | [![처음 제품라인을 도입할 때의 콜드 스타트 패턴](./pages/441.webp)](./preview/417-447-patterns-production.md#p441)<br>**441쪽 · 첫 제품라인 도입 패턴** |
 
 ## 고객별 옵션이 늘어날 때 검토할 설계 질문
 
