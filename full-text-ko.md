@@ -1,12 +1,10 @@
 # 소프트웨어 제품라인 (Software Product Lines) — 한국어 전문
 
-[한국어 번역 PDF (513쪽)](./software-product-lines-ko.pdf)
+[온라인 미리보기 목차](./README.md#온라인-미리보기) · [한국어 PDF 다운로드](https://github.com/rage147-OwO/software-product-lines-ko/raw/refs/heads/main/software-product-lines-ko.pdf)
 
-한국어 번역 PDF를 쪽 순서대로 옮겼습니다. 그림·표·도표는 각 쪽의 **페이지 이미지**를 펼치면 PDF에 실린 모습으로 볼 수 있습니다. 본문의 줄바꿈과 반복되는 머리글·바닥글을 정리했습니다.
+513쪽의 본문을 PDF 순서대로 옮겼습니다. 쪽마다 **슬라이드와 도표 보기** 링크를 붙였습니다. 본문과 슬라이드 이미지를 한 화면에서 읽으려면 온라인 미리보기에서 구간을 선택하세요.
 
 Carnegie Mellon University Software Engineering Institute, *Software Product Lines* (2020). 원문의 본문과 삽화에는 CC BY 4.0이 적용되며 로고와 상표는 적용 범위에서 제외됩니다. [원문 강의](https://www.sei.cmu.edu/library/introduction-to-software-product-lines-course/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-반복되는 바닥글에는 © 2020 Carnegie Mellon University 및 일반 공개·무제한 배포 승인 문구가 있습니다. 자세한 저작권과 배포 조건은 2쪽에 있습니다.
 
 ## 1쪽 · 소프트웨어 제품군
 
@@ -16,12 +14,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 1쪽](./pages/001.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p001)
 
 ## 2쪽
 
@@ -51,12 +44,7 @@ Carnegie Mellon University Software Engineering Institute, Software Product Line
 
 SEI 원문 CC BY 4.0 이용허락
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 2쪽](./pages/002.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p002)
 
 ## 3쪽 · 소개
 
@@ -72,12 +60,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 - 코스 기대치
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 3쪽](./pages/003.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p003)
 
 ## 4쪽 · 코스 목표
 
@@ -92,12 +75,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 - 소프트웨어 제품군을 다른 기술 및 비즈니스 동향과 연관시킵니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 4쪽](./pages/004.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p004)
 
 ## 5쪽 · 수강신청 기준
 
@@ -110,12 +88,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 - 기본 소프트웨어 아키텍처 개념에 대한 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 5쪽](./pages/005.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p005)
 
 ## 6쪽 · 코스 결과
 
@@ -128,12 +101,7 @@ SEI 원문 CC BY 4.0 이용허락
 - 제품군 진단 방법 및 채택 로드맵
 - 제품군 접근 방식을 다른 기술 및 비즈니스 트렌드와 결합하는 방법
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 6쪽](./pages/006.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p006)
 
 ## 7쪽 · 코스 구조
 
@@ -147,12 +115,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 7쪽](./pages/007.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p007)
 
 ## 8쪽 · 코스 전략
 
@@ -160,12 +123,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 과정 내용은 소프트웨어 제품군: 실습 및 패턴을 기반으로 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 8쪽](./pages/008.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p008)
 
 ## 9쪽 · 코스 자료
 
@@ -185,12 +143,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 - 살리온 사례 연구
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 9쪽](./pages/009.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p009)
 
 ## 10쪽 · 코스 의제: 첫째 날
 
@@ -208,12 +161,7 @@ SEI 원문 CC BY 4.0 이용허락
 - 기술경영 실무분야
 - 조직관리 실무분야
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 10쪽](./pages/010.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p010)
 
 ## 11쪽 · 코스 일정: 2일차
 
@@ -228,12 +176,7 @@ SEI 원문 CC BY 4.0 이용허락
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 11쪽](./pages/011.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p011)
 
 ## 12쪽 · 교전 규칙
 
@@ -249,12 +192,7 @@ SEI 원문 CC BY 4.0 이용허락
 - 휴대폰, 노트북, PDA를 꺼주세요.
 - 정시에 시작하도록 해보자.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 12쪽](./pages/012.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p012)
 
 ## 13쪽 · 과정 수료 기준
 
@@ -263,21 +201,11 @@ SEI 원문 CC BY 4.0 이용허락
 - 이틀 동안 교실 토론에 적극적으로 참여합니다.
 - 수업 시간을 놓치지 마세요
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 13쪽](./pages/013.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p013)
 
 ## 14쪽 · 지금까지 질문이 있습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 14쪽](./pages/014.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/001-014-course-introduction.md#p014)
 
 ## 15쪽 · 소프트웨어 제품군
 
@@ -287,12 +215,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 15쪽](./pages/015.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p015)
 
 ## 16쪽 · 코스 구조
 
@@ -306,12 +229,7 @@ Software Engineering Institute Carnegie Mellon University
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 16쪽](./pages/016.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p016)
 
 ## 17쪽 · 세션 1 목표
 
@@ -320,12 +238,7 @@ Software Engineering Institute Carnegie Mellon University
 - 소프트웨어 제품군의 개념
 - 소프트웨어 제품군과 관련된 기본 용어
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 17쪽](./pages/017.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p017)
 
 ## 18쪽 · 세션 1 목차
 
@@ -335,23 +248,13 @@ Software Engineering Institute Carnegie Mellon University
 
 용어
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 18쪽](./pages/018.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p018)
 
 ## 19쪽 · 비즈니스 성공에는 소프트웨어 역량이 필요합니다
 
 소프트웨어는 모든 분야에 널리 퍼져 있습니다. 소프트웨어는 많은 조직, 심지어 소프트웨어 사업에 종사할 생각을 전혀 하지 않은 조직의 수익이 되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 19쪽](./pages/019.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p019)
 
 ## 20쪽 · 보편적인 비즈니스 목표
 
@@ -381,34 +284,19 @@ AND
 
 대량 맞춤화
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 20쪽](./pages/020.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p020)
 
 ## 21쪽 · 소프트웨어(시스템) 전략
 
 프로세스 개선 기술 혁신 재사용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 21쪽](./pages/021.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p021)
 
 ## 22쪽 · 고유한 시스템은 거의 없습니다.
 
 대부분의 조직은 기능별로 차별화된 유사한 시스템 제품군을 생산합니다. 재사용 전략이 합리적입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 22쪽](./pages/022.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p022)
 
 ## 23쪽 · 재사용: 관리 과제
 
@@ -418,12 +306,7 @@ AND
 
 그리고 아 그런데 시스템은 더 복잡합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 23쪽](./pages/023.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p023)
 
 ## 24쪽 · 재사용: 개발자 과제
 
@@ -433,12 +316,7 @@ AND
 
 그러나 여전히 통합 문제, 악몽 테스트, 기능적 변동성에 대응하는 문제, 여러 가지 유사한 구성을 처리하는 문제, 더 짧은 시간에 더 많은 작업을 수행해야 한다는 경영진의 지속적인 압력이 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 24쪽](./pages/024.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p024)
 
 ## 25쪽 · 재사용 내역
 
@@ -460,12 +338,7 @@ AND
 
 Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 결과가 비즈니스 목표를 달성하지 못했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 25쪽](./pages/025.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p025)
 
 ## 26쪽 · 재사용 내역
 
@@ -489,12 +362,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 구성 요소
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 26쪽](./pages/026.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p026)
 
 ## 27쪽 · 전략적 재사용을 상상해 보세요
 
@@ -506,12 +374,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 기술 전략
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 27쪽](./pages/027.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p027)
 
 ## 28쪽 · ChelseaTech: 선박 시스템 2000
 
@@ -524,12 +387,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 비용 및 일정 목표가 예상대로 충족되었습니다.
 - 고객 만족도가 높습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 28쪽](./pages/028.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p028)
 
 ## 29쪽 · Cummins, Inc.: 디젤 엔진 제어 시스템
 
@@ -543,12 +401,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 제품 일정을 준수합니다.
 - 제품군 접근법을 통해 Cummins는 산업용 디젤 엔진 시장에 빠르게 진입한 뒤 시장을 주도할 수 있었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 29쪽](./pages/029.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p029)
 
 ## 30쪽 · 국가 정찰 사무소/레이시온: 제어 채널 툴킷
 
@@ -559,12 +412,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 시스템 개발 시간과 비용이 50% 감소했습니다.
 - 제품 위험이 감소했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 30쪽](./pages/030.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p030)
 
 ## 31쪽 · 마켓 메이커 GMBH: 합병
 
@@ -573,12 +421,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 각 제품은 "고유하게" 구성됩니다.
 - 맞춤형 시스템을 구축하는 데는 3일이 소요됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 31쪽](./pages/031.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p031)
 
 ## 32쪽 · Nokia 휴대폰
 
@@ -598,12 +441,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 제품 동작에 필요합니다.
 - 제품 출시 후 변경 사항
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 32쪽](./pages/032.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p032)
 
 ## 33쪽 · 그들은 어떻게 했나요?
 
@@ -613,12 +451,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 라인
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 33쪽](./pages/033.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p033)
 
 ## 34쪽 · 제품군은 입증된 개념입니다.
 
@@ -632,12 +465,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 출처: www.burgerking.com
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 34쪽](./pages/034.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p034)
 
 ## 35쪽 · 재사용 내역: 임시에서 체계적으로
 
@@ -665,12 +493,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 소프트웨어 제품 라인
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 35쪽](./pages/035.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p035)
 
 ## 36쪽 · 소프트웨어 제품군이란 무엇인가?
 
@@ -679,12 +502,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 검증된 개념의 새로운 적용
 - 소프트웨어 공학에서 혁신적이며 발전 중인 개념
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 36쪽](./pages/036.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p036)
 
 ## 37쪽 · 소프트웨어 제품군
 
@@ -719,12 +537,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 공통성을 경제적으로 활용합니다.
 - 바운드 변형
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 37쪽](./pages/037.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p037)
 
 ## 38쪽 · 제품군이 어떻게 도움이 됩니까?
 
@@ -755,12 +568,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 제품군 = 전략적 재사용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 38쪽](./pages/038.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p038)
 
 ## 39쪽 · 핵심 개념
 
@@ -774,12 +582,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 제품 세트
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 39쪽](./pages/039.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p039)
 
 ## 40쪽 · 핵심 개념
 
@@ -801,12 +604,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 사업 타당성 분석
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 40쪽](./pages/040.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p040)
 
 ## 41쪽 · 세션 1 목차
 
@@ -816,12 +614,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 용어
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 41쪽](./pages/041.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p041)
 
 ## 42쪽 · 소프트웨어 제품군이 아님 ‑ 1
 
@@ -844,12 +637,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 - 핵심 자산 기반은 결코 육성되지 않았습니다
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 42쪽](./pages/042.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p042)
 
 ## 43쪽 · 소프트웨어 제품군이 아님 ‑ 2
 
@@ -869,12 +657,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 - 여러 제품을 동시에 출시/지원하지 않음 상호 운용성을 촉진하고 상용 구성 요소 유지 및 지원과 관련된 비용을 줄이기 위한
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 43쪽](./pages/043.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p043)
 
 ## 44쪽 · 소프트웨어 제품군이 아님 ‑ 3
 
@@ -883,12 +666,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 - 제약은 상호 운용성을 촉진하고 상용 구성 요소 유지 및 지원과 관련된 비용을 줄입니다.
 - 자산 및 생산 능력을 제공하지 않습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 44쪽](./pages/044.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p044)
 
 ## 45쪽 · 세션 1 목차
 
@@ -898,12 +676,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 용어
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 45쪽](./pages/045.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p045)
 
 ## 46쪽 · 중요 용어 ‑ 1
 
@@ -915,12 +688,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 도메인: 해당 분야의 실무자가 이해하는 일련의 개념 및 용어로 특징지어지는 지식 또는 활동 영역입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 46쪽](./pages/046.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p046)
 
 ## 47쪽 · 중요 용어 ‑ 2
 
@@ -932,12 +700,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 전략적 재사용: 긴밀하게 연결된 비즈니스 및 기술 전략을 구현하는 계획적이고 체계적인 재사용입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 47쪽](./pages/047.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p047)
 
 ## 48쪽 · 대체 용어
 
@@ -969,12 +732,7 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 응용 엔지니어링
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 48쪽](./pages/048.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p048)
 
 ## 49쪽 · 세션 1 요약
 
@@ -982,23 +740,13 @@ Focus는 소규모이고 기회주의적이며 기술 중심적이었습니다. 
 
 소프트웨어 제품군에는 이전 소프트웨어 재사용 패러다임과 다른 전략적, 계획적 재사용이 포함됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 49쪽](./pages/049.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p049)
 
 ## 50쪽 · 연습 1
 
 비소프트웨어 및 소프트웨어 제품군의 예.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 50쪽](./pages/050.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/015-050-concepts.md#p050)
 
 ## 51쪽 · 소프트웨어 제품군
 
@@ -1008,12 +756,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 51쪽](./pages/051.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p051)
 
 ## 52쪽 · 세션 2 목표
 
@@ -1023,12 +766,7 @@ Software Engineering Institute Carnegie Mellon University
 - 소프트웨어 제품군과 관련된 개별 이점
 - 소프트웨어 제품군의 비용 대비 이점에 대한 조사
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 52쪽](./pages/052.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p052)
 
 ## 53쪽 · 세션 2 목차
 
@@ -1038,12 +776,7 @@ Software Engineering Institute Carnegie Mellon University
 
 비용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 53쪽](./pages/053.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p053)
 
 ## 54쪽 · 조직의 이점
 
@@ -1063,12 +796,7 @@ Software Engineering Institute Carnegie Mellon University
 - 고객 만족도 향상
 - 비용, 일정 및 품질의 예측 가능성을 높입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 54쪽](./pages/054.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p054)
 
 ## 55쪽 · 제품군 이점의 추가 예 ‑ 1
 
@@ -1083,12 +811,7 @@ Motorola ‑ FLEXworks 프로젝트(단방향 호출기 제품군)
 - 사이클 시간 4배 향상
 - 80% 재사용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 55쪽](./pages/055.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p055)
 
 ## 56쪽 · 제품군 이점의 추가 예 ‑ 2
 
@@ -1110,12 +833,7 @@ http://www.sei.cmu.edu/productlines/plp\_hof.html
 
 http://www.sei.cmu.edu/productlines/plp\_catalog.html
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 56쪽](./pages/056.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p056)
 
 ## 57쪽 · 요약: 조직의 이점
 
@@ -1133,12 +851,7 @@ http://www.sei.cmu.edu/productlines/plp\_catalog.html
 
 - 신제품을 신속하게 개발할 수 있는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 57쪽](./pages/057.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p057)
 
 ## 58쪽 · 세션 2 목차
 
@@ -1148,12 +861,7 @@ http://www.sei.cmu.edu/productlines/plp\_catalog.html
 
 비용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 58쪽](./pages/058.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p058)
 
 ## 59쪽 · 혜택을 받는 개인
 
@@ -1177,12 +885,7 @@ COO
 
 고객
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 59쪽](./pages/059.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p059)
 
 ## 60쪽 · 개인 혜택 ‑ 1
 
@@ -1208,12 +911,7 @@ COO
 - 확고한 역할과 책임
 - 효율적인 생산
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 60쪽](./pages/060.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p060)
 
 ## 61쪽 · 개별 혜택 ‑ 2
 
@@ -1232,12 +930,7 @@ COO
 
 - 새로운 기술을 배우는 시간을 가졌습니다 –팀의 일원으로 확립된 품질 기록과 명성을 갖춘 제품을 제작합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 61쪽](./pages/061.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p061)
 
 ## 62쪽 · 개별 혜택 ‑ 3
 
@@ -1258,12 +951,7 @@ COO
 - 공유 유지 관리 비용
 - 사용자 그룹
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 62쪽](./pages/062.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p062)
 
 ## 63쪽 · 개별 혜택 ‑ 4
 
@@ -1274,12 +962,7 @@ COO
 - 더 나은 교육 자료 및 문서
 - 다른 사용자의 네트워크
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 63쪽](./pages/063.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p063)
 
 ## 64쪽 · 세션 2 목차
 
@@ -1289,12 +972,7 @@ COO
 
 비용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 64쪽](./pages/064.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p064)
 
 ## 65쪽 · 필요한 변경 사항
 
@@ -1302,12 +980,7 @@ COO
 
 제품군 아키텍처는 성공의 핵심입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 65쪽](./pages/065.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p065)
 
 ## 66쪽 · 소프트웨어 제품군의 비용
 
@@ -1343,12 +1016,7 @@ COO
 
 제품군 관련 자산과 절차를 중심으로 한 교육과 전문성이 필요합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 66쪽](./pages/066.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p066)
 
 ## 67쪽 · 제품군의 경제성
 
@@ -1366,12 +1034,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 미국 매사추세츠주 레딩, Addison‑Wesley, 1999.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 67쪽](./pages/067.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p067)
 
 ## 68쪽 · 제품군의 경제성
 
@@ -1391,12 +1054,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 미국 매사추세츠주 레딩, Addison‑Wesley, 1999.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 68쪽](./pages/068.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p068)
 
 ## 69쪽 · 세션 2 요약
 
@@ -1406,12 +1064,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 무시할 수 없는 소프트웨어 제품군 접근 방식과 관련된 비용이 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 69쪽](./pages/069.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p069)
 
 ## 70쪽 · 토론
 
@@ -1419,12 +1072,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 소프트웨어 제품군 접근 방식의 잠재적 이점이 조직의 비용과 위험보다 더 큰지 어떻게 결정하시겠습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 70쪽](./pages/070.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/051-070-economics.md#p070)
 
 ## 71쪽 · 소프트웨어 제품군
 
@@ -1434,23 +1082,13 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 71쪽](./pages/071.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p071)
 
 ## 72쪽 · 세션 3 목표
 
 이 세션에서는 참가자들에게 소프트웨어 제품군의 세 가지 필수 활동을 소개합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 72쪽](./pages/072.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p072)
 
 ## 73쪽 · 세션 3 목차
 
@@ -1462,12 +1100,7 @@ Software Engineering Institute Carnegie Mellon University
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 73쪽](./pages/073.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p073)
 
 ## 74쪽 · 제품군 실무
 
@@ -1489,12 +1122,7 @@ Software Engineering Institute Carnegie Mellon University
 
 - 아티팩트 성숙도
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 74쪽](./pages/074.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p074)
 
 ## 75쪽 · 소프트웨어 제품군 실무를 위한 SEI 프레임워크SM
 
@@ -1512,12 +1140,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 카네기멜론대학교.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 75쪽](./pages/075.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p075)
 
 ## 76쪽 · 프레임워크의 목표
 
@@ -1532,12 +1155,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 프레임워크는 성숙도 모델이나 프로세스 가이드가 아닙니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 76쪽](./pages/076.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p076)
 
 ## 77쪽 · SEI 정보 출처
 
@@ -1555,12 +1173,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 실제 제품군에서 고객과 함께
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 77쪽](./pages/077.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p077)
 
 ## 78쪽 · 세 가지 필수 활동
 
@@ -1574,12 +1187,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 78쪽](./pages/078.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p078)
 
 ## 79쪽 · 필수 활동의 성격
 
@@ -1595,12 +1203,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 전체적으로 여러 수준의 강력한 관리가 필요합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 79쪽](./pages/079.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p079)
 
 ## 80쪽 · 세션 3 목차
 
@@ -1612,12 +1215,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 80쪽](./pages/080.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p080)
 
 ## 81쪽 · 핵심 자산 개발
 
@@ -1631,12 +1229,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 81쪽](./pages/081.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p081)
 
 ## 82쪽 · 핵심 자산 개발 목표
 
@@ -1652,12 +1245,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 - 핵심 자산 개발이 수행되는 방식
 - 생성되는 출력의 특성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 82쪽](./pages/082.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p082)
 
 ## 83쪽 · 핵심 자산 개발
 
@@ -1675,12 +1263,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 83쪽](./pages/083.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p083)
 
 ## 84쪽 · 상황적 요인
 
@@ -1698,12 +1281,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 자산, 오픈 소스 자산, 웹 자산, 라이브러리, 프레임워크, 알고리즘, 도구)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 84쪽](./pages/084.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p084)
 
 ## 85쪽 · 핵심 자산 개발 출력 ‑ 1
 
@@ -1716,12 +1294,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 - 제품군의 범위가 진화합니다.
 - 제품군 범위를 정의하는 것을 종종 범위 지정이라고 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 85쪽](./pages/085.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p085)
 
 ## 86쪽 · 핵심 자산 개발 출력 ‑ 2
 
@@ -1736,12 +1309,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 - 각 핵심 자산에는 실제 제품 개발에 사용되는 방법을 지정하는 첨부된 프로세스가 있어야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 86쪽](./pages/086.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p086)
 
 ## 87쪽 · 부속 프로세스
 
@@ -1761,12 +1329,7 @@ http://www.sei.cmu.edu/productlines/framework.html
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 87쪽](./pages/087.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p087)
 
 ## 88쪽 · 핵심 자산 개발 출력 ‑ 3
 
@@ -1789,12 +1352,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 - 에는 일정, 자재 명세서 및 지표가 포함됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 88쪽](./pages/088.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p088)
 
 ## 89쪽 · 제품군 생산 계획
 
@@ -1810,12 +1368,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 프로젝트 세부사항
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 89쪽](./pages/089.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p089)
 
 ## 90쪽 · 세션 3 목차
 
@@ -1827,12 +1380,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 90쪽](./pages/090.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p090)
 
 ## 91쪽 · 제품 개발
 
@@ -1846,12 +1394,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 91쪽](./pages/091.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p091)
 
 ## 92쪽 · 제품 개발 목표
 
@@ -1861,12 +1404,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 이들 조직은 생산 능력을 키우면 많은 제품을 신속하게 생산할 수 있다는 것을 인식하고 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 92쪽](./pages/092.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p092)
 
 ## 93쪽 · 제품 개발
 
@@ -1892,12 +1430,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 93쪽](./pages/093.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p093)
 
 ## 94쪽 · 제품 개발 입력 및 출력
 
@@ -1915,12 +1448,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 특별한 경우, 개발된 제품이 실제로 부품일 수도 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 94쪽](./pages/094.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p094)
 
 ## 95쪽 · 세션 3 목차
 
@@ -1932,12 +1460,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 95쪽](./pages/095.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p095)
 
 ## 96쪽 · 관리
 
@@ -1951,12 +1474,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 96쪽](./pages/096.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p096)
 
 ## 97쪽 · 관리 ‑ 1
 
@@ -1972,12 +1490,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 - 생산 방식을 결정합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 97쪽](./pages/097.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p097)
 
 ## 98쪽 · 관리 ‑ 2
 
@@ -1997,12 +1510,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 - 제품군 채택 계획을 생성하고 구현합니다.
 - 조직에 적합한 방식으로 접근 방식을 시작하고 제도화합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 98쪽](./pages/098.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p098)
 
 ## 99쪽 · 소프트웨어 제품군 관리 에는 리더십이 필요합니다
 
@@ -2017,12 +1525,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 - 잠재적인 탈선을 방지합니다.
 - 피드백을 요청하고 지속적으로 접근 방식을 개선합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 99쪽](./pages/099.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p099)
 
 ## 100쪽 · 필수 제품군 활동
 
@@ -2038,12 +1541,7 @@ b. 실행 및 관리가 가능하도록 프로젝트 세부사항을 제시합�
 
 이들 세 가지 모두를 혼합하는 것과 마찬가지로 이들 각각도 필수적입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 100쪽](./pages/100.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p100)
 
 ## 101쪽 · 다양한 접근 방식 ‑ 1
 
@@ -2059,12 +1557,7 @@ Proactive: 핵심 자산을 먼저 개발하세요.
 - 훨씬 낮은 진입 비용
 - 아키텍처 및 기타 핵심 자산은 강력하고 확장 가능하며 향후 제품군 요구 사항에 적합해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 101쪽](./pages/101.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p101)
 
 ## 102쪽 · 다양한 접근 방식 ‑ 2
 
@@ -2080,12 +1573,7 @@ Proactive: 핵심 자산을 먼저 개발하세요.
 
 - …
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 102쪽](./pages/102.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p102)
 
 ## 103쪽 · 세션 3 요약
 
@@ -2099,12 +1587,7 @@ Proactive: 핵심 자산을 먼저 개발하세요.
 
 소프트웨어 제품군에는 기술과 비즈니스 관행의 조화가 필요합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 103쪽](./pages/103.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p103)
 
 ## 104쪽 · 토론
 
@@ -2116,12 +1599,7 @@ Proactive: 핵심 자산을 먼저 개발하세요.
 
 귀하의 조직에서 제품군 접근 방식으로 전환하려는 경우 어떤 접근 방식(사전적 또는 사후적)을 선택하시겠습니까? 왜? 증분 방식을 사용하시겠습니까? 왜?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 104쪽](./pages/104.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/071-104-essential-activities.md#p104)
 
 ## 105쪽 · 소프트웨어 제품군
 
@@ -2131,12 +1609,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 105쪽](./pages/105.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p105)
 
 ## 106쪽 · 코스 구조
 
@@ -2150,12 +1623,7 @@ Software Engineering Institute Carnegie Mellon University
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 106쪽](./pages/106.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p106)
 
 ## 107쪽 · 필수 활동 추진
 
@@ -2167,23 +1635,13 @@ Software Engineering Institute Carnegie Mellon University
 
 실무 영역은 "핵심 자산 개발"과 같은 광범위한 필수 사항보다 더 작고 다루기 쉬운 활동을 정의하여 필수 활동을 보다 달성 가능하게 만드는 데 도움이 됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 107쪽](./pages/107.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p107)
 
 ## 108쪽 · 세션 1 목표
 
 이 세션에서는 참가자들에게 제품군 실무 영역의 개념을 소개합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 108쪽](./pages/108.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p108)
 
 ## 109쪽 · 실무 영역 설명
 
@@ -2197,12 +1655,7 @@ Software Engineering Institute Carnegie Mellon University
 - 관련 위험
 - 추가 자료
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 109쪽](./pages/109.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p109)
 
 ## 110쪽 · 세 가지 업무 분야 카테고리
 
@@ -2226,12 +1679,7 @@ Software Engineering Institute Carnegie Mellon University
 
 관리 및 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 110쪽](./pages/110.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p110)
 
 ## 111쪽 · 프레임워크 버전 5.0
 
@@ -2321,12 +1769,7 @@ Software Engineering Institute Carnegie Mellon University
 
 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 111쪽](./pages/111.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p111)
 
 ## 112쪽 · 세션 1 요약
 
@@ -2336,12 +1779,7 @@ Software Engineering Institute Carnegie Mellon University
 
 1.소프트웨어 엔지니어링 2.기술 관리 3.조직 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 112쪽](./pages/112.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/105-112-practice-areas.md#p112)
 
 ## 113쪽 · 소프트웨어 제품군
 
@@ -2357,12 +1795,7 @@ Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 113쪽](./pages/113.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p113)
 
 ## 114쪽 · 세션 2 목표
 
@@ -2375,12 +1808,7 @@ Carnegie Mellon University
 
 –컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 114쪽](./pages/114.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p114)
 
 ## 115쪽 · 세션 2 목차
 
@@ -2394,34 +1822,19 @@ Carnegie Mellon University
 
 컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 115쪽](./pages/115.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p115)
 
 ## 116쪽 · 소프트웨어공학 실무분야 ‑ 1
 
 소프트웨어 엔지니어링 실무 영역은 핵심 자산과 제품을 모두 생성하고 발전시키기 위해 적절한 기술을 적용하는 데 필요한 영역입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 116쪽](./pages/116.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p116)
 
 ## 117쪽 · 소프트웨어공학 실무분야 ‑ 2
 
 아키텍처 정의 아키텍처 평가 컴포넌트 개발 기존 자산 채굴 요구공학 소프트웨어 시스템 통합 테스트 관련 도메인 이해 외부에서 사용 가능한 소프트웨어 사용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 117쪽](./pages/117.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p117)
 
 ## 118쪽 · 세션 2 목차
 
@@ -2435,12 +1848,7 @@ Carnegie Mellon University
 
 컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 118쪽](./pages/118.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p118)
 
 ## 119쪽 · 관련 도메인 이해 ‑ 1
 
@@ -2455,12 +1863,7 @@ Carnegie Mellon University
 - 반복되는 문제에 대한 이해 도메인 내
 - 알려진 솔루션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 119쪽](./pages/119.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p119)
 
 ## 120쪽 · 관련 도메인 이해 ‑ 2
 
@@ -2472,12 +1875,7 @@ Carnegie Mellon University
 
 적용 가능한 모든 도메인 지식에 대한 광범위한 분석을 수행하지 않고도 건전한 비즈니스 결정을 내리려면 충분한 정보가 필요합니다. 이전 경험에서 얻은 전문 지식이 담긴
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 120쪽](./pages/120.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p120)
 
 ## 121쪽 · 관련 도메인 이해 ‑ 3
 
@@ -2494,12 +1892,7 @@ Carnegie Mellon University
 
 도메인 이해에는 분석 및 추론을 위한 수단으로 사용할 수 있는 주요 도메인 정보가 모두 포함되어야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 121쪽](./pages/121.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p121)
 
 ## 122쪽 · 관련 도메인 이해: 제품군의 독특한 측면
 
@@ -2515,12 +1908,7 @@ Carnegie Mellon University
 
 도메인 이해는 제품군의 범위와 관련 사업 타당성 분석를 알려주고, 이는 결국 아키텍처와 기타 핵심 자산을 주도합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 122쪽](./pages/122.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p122)
 
 ## 123쪽 · 관련 도메인 이해: 적용 예
 
@@ -2540,12 +1928,7 @@ Carnegie Mellon University
 
 도메인 특정 모델링(DSM)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 123쪽](./pages/123.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p123)
 
 ## 124쪽 · 관련 도메인 이해: 연습 위험
 
@@ -2561,12 +1944,7 @@ Carnegie Mellon University
 
 - 관리 의지 부족
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 124쪽](./pages/124.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p124)
 
 ## 125쪽 · 관련 도메인 이해: 를 참조하세요.
 
@@ -2582,12 +1960,7 @@ Carnegie Mellon University
 
 \[와이스 1999a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 125쪽](./pages/125.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p125)
 
 ## 126쪽 · 세션 2 목차
 
@@ -2601,12 +1974,7 @@ Carnegie Mellon University
 
 컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 126쪽](./pages/126.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p126)
 
 ## 127쪽 · 요구공학 ‑ 1
 
@@ -2622,12 +1990,7 @@ Carnegie Mellon University
 - 반드시 갖춰야 할 자질
 - 시스템과 개발이 충족해야 하는 제약 조건
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 127쪽](./pages/127.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p127)
 
 ## 128쪽 · 요구공학 ‑ 2
 
@@ -2645,12 +2008,7 @@ Carnegie Mellon University
 
 \[도르프만 1997a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 128쪽](./pages/128.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p128)
 
 ## 129쪽 · 요구공학 ‑ 3
 
@@ -2669,12 +2027,7 @@ Carnegie Mellon University
 - 시간이 지남에 따라
 - 제품 전반에 걸쳐
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 129쪽](./pages/129.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p129)
 
 ## 130쪽 · 요구사항 엔지니어링: 제품군의 독특한 측면 ‑ 1
 
@@ -2688,12 +2041,7 @@ Carnegie Mellon University
 
 - 델타는 부록, 변경 사항 집합 또는 매개 변수 인스턴스화 집합일 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 130쪽](./pages/130.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p130)
 
 ## 131쪽 · 요구사항 엔지니어링: 제품군의 독특한 측면 ‑ 2
 
@@ -2707,12 +2055,7 @@ Carnegie Mellon University
 
 요구사항 관리는 요구사항 프로세스의 이중/단계적(공통, 특정) 특성을 허용해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 131쪽](./pages/131.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p131)
 
 ## 132쪽 · 요구사항 엔지니어링: 제품군의 독특한 측면 ‑ 3
 
@@ -2725,12 +2068,7 @@ Carnegie Mellon University
 - 제품군 전반에 걸친 테스트를 주도합니다.
 - 제품 일정 및 예산의 기초를 형성합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 132쪽](./pages/132.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p132)
 
 ## 133쪽 · 요구사항 엔지니어링: 적용 예 ‑ 1
 
@@ -2740,12 +2078,7 @@ Carnegie Mellon University
 
 기능 모델링은 객체 및 사용 사례 모델링을 보완하고 재사용을 준비하기 위해 공통성 및 변형 분석 결과를 구성하는 데 사용할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 133쪽](./pages/133.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p133)
 
 ## 134쪽 · 요구사항 엔지니어링: 적용 예 ‑ 2
 
@@ -2755,12 +2088,7 @@ Carnegie Mellon University
 
 관련 작업 산출물에 대한 요구사항 추적성을 사용하여 제품의 설계 및 구현이 해당 제품에 대한 요구사항을 충족하는지 확인할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 134쪽](./pages/134.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p134)
 
 ## 135쪽 · 요구사항 엔지니어링: 연습 위험
 
@@ -2774,12 +2102,7 @@ Carnegie Mellon University
 
 - 기능 이외의 품질을 설명하지 못하여 필수 품질 속성 목표를 충족하지 못하는 제품을 초래합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 135쪽](./pages/135.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p135)
 
 ## 136쪽 · 요구사항 엔지니어링: 를 참조하세요.
 
@@ -2789,12 +2112,7 @@ Carnegie Mellon University
 
 \[데이비스 1990a\] \[도르프만 1997a\] \[폴크 1997a\] \[슈미드 2006a\] \[솜머빌 1997a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 136쪽](./pages/136.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p136)
 
 ## 137쪽 · 세션 2 목차
 
@@ -2808,12 +2126,7 @@ Carnegie Mellon University
 
 컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 137쪽](./pages/137.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p137)
 
 ## 138쪽 · 아키텍처 정의 ‑ 1
 
@@ -2831,12 +2144,7 @@ Carnegie Mellon University
 
 애디슨‑웨슬리, 2003.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 138쪽](./pages/138.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p138)
 
 ## 139쪽 · 아키텍처 정의 ‑ 2
 
@@ -2868,12 +2176,7 @@ Carnegie Mellon University
 
 올바른 아키텍처는 시스템 성공을 위한 길을 열어줍니다. 잘못된 아키텍처는 일반적으로 일종의 재난을 초래합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 139쪽](./pages/139.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p139)
 
 ## 140쪽 · 아키텍처 정의 ‑ 3
 
@@ -2892,12 +2195,7 @@ Carnegie Mellon University
 
 - 이에 대한 적합성을 보장합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 140쪽](./pages/140.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p140)
 
 ## 141쪽 · 아키텍처 정의: 제품군의 독특한 측면 ‑ 1
 
@@ -2917,12 +2215,7 @@ Carnegie Mellon University
 - 생산 전략 및 생산 제약
 - 효율적인 통합
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 141쪽](./pages/141.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p141)
 
 ## 142쪽 · 아키텍처 정의: 제품군의 독특한 측면 ‑ 2
 
@@ -2935,12 +2228,7 @@ Carnegie Mellon University
 
 각 제품에는 변형 메커니즘을 실행하여 달성한 제품군 아키텍처의 인스턴스인 자체 아키텍처가 있을 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 142쪽](./pages/142.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p142)
 
 ## 143쪽 · 아키텍처 정의: 적용 예 ‑ 1
 
@@ -2950,12 +2238,7 @@ Carnegie Mellon University
 - 사용 아키텍처 변형을 위한
 - 계획
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 143쪽](./pages/143.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p143)
 
 ## 144쪽 · 아키텍처 정의: 적용 예 ‑ 2
 
@@ -2977,12 +2260,7 @@ Carnegie Mellon University
 
 모듈 전체에 분산
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 144쪽](./pages/144.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p144)
 
 ## 145쪽 · 아키텍처 정의: 적용 예 ‑ 3
 
@@ -2997,12 +2275,7 @@ Carnegie Mellon University
 - 생성 및 생성기
 - 애플리케이션 또는 서비스 구성요소 프레임워크
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 145쪽](./pages/145.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p145)
 
 ## 146쪽 · 아키텍처 정의: 적용 예 ‑ 4
 
@@ -3012,12 +2285,7 @@ Carnegie Mellon University
 - 먼저 관련 뷰를 문서화한 다음 뷰 전체에 적용되는 정보를 문서화하는 SEI "뷰 및 그 너머" 접근 방식 계약적 접근 방식을 사용하여 구성 요소 인터페이스를 지정하는
 - 서로 맞지 않거나 제대로 상호 작용하지 않는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 146쪽](./pages/146.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p146)
 
 ## 147쪽 · 아키텍처 정의: 실무 위험 ‑ 1
 
@@ -3043,12 +2311,7 @@ Carnegie Mellon University
 
 - 과도한 요소 간 종속성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 147쪽](./pages/147.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p147)
 
 ## 148쪽 · 아키텍처 정의: 실무 위험 ‑ 2
 
@@ -3068,12 +2331,7 @@ Carnegie Mellon University
 
 - 타이밍 불량
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 148쪽](./pages/148.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p148)
 
 ## 149쪽 · 아키텍처 정의: 추가 자료용
 
@@ -3101,12 +2359,7 @@ Carnegie Mellon University
 
 문제 해결 \[잭슨 2000a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 149쪽](./pages/149.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p149)
 
 ## 150쪽 · 토론
 
@@ -3116,12 +2369,7 @@ Carnegie Mellon University
 
 3.제품군 설계자는 어떤 자질을 갖추어야 합니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 150쪽](./pages/150.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p150)
 
 ## 151쪽 · 세션 2 목차
 
@@ -3135,12 +2383,7 @@ Carnegie Mellon University
 
 컴포넌트 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 151쪽](./pages/151.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p151)
 
 ## 152쪽 · 컴포넌트 개발 ‑ 1
 
@@ -3148,12 +2391,7 @@ Carnegie Mellon University
 
 이 목록은 개발, 마이닝 및 인수 팀에 소프트웨어 시스템을 구성할 부품을 공급하기 위한 행진 명령을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 152쪽](./pages/152.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p152)
 
 ## 153쪽 · 컴포넌트 개발 ‑ 2
 
@@ -3167,12 +2405,7 @@ Carnegie Mellon University
 
 애디슨‑웨슬리, 2002.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 153쪽](./pages/153.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p153)
 
 ## 154쪽 · 컴포넌트 개발: 제품군의 독특한 측면
 
@@ -3182,12 +2415,7 @@ Carnegie Mellon University
 
 제품군 특유의 컴포넌트 개발의 독특한 측면은 개발된 부품에 필요한 변형을 제공한다는 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 154쪽](./pages/154.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p154)
 
 ## 155쪽 · 구성 요소 개발: 적용 예 ‑ 1
 
@@ -3203,12 +2431,7 @@ Carnegie Mellon University
 
 - 정적 라이브러리: 컴파일 시간 이후에 링크되는 외부 함수를 포함합니다. 라이브러리를 변경하면 이름과 서명이 알려진 함수의 구현을 변경할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 155쪽](./pages/155.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p155)
 
 ## 156쪽 · 컴포넌트 개발: 적용 예 ‑ 2
 
@@ -3222,12 +2445,7 @@ Carnegie Mellon University
 
 - 디자인 패턴: 다양한 핸드북에 카탈로그된 확장 가능한 OO 솔루션 템플릿
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 156쪽](./pages/156.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p156)
 
 ## 157쪽 · 컴포넌트 개발: 실무 위험
 
@@ -3249,12 +2467,7 @@ Carnegie Mellon University
 - 선택
 - 품질이 낮은 부품
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 157쪽](./pages/157.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p157)
 
 ## 158쪽 · 컴포넌트 개발: 추가 자료용
 
@@ -3264,12 +2477,7 @@ Carnegie Mellon University
 
 \[Szyperski 2002a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 158쪽](./pages/158.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p158)
 
 ## 159쪽 · 세션 2 요약
 
@@ -3281,12 +2489,7 @@ Carnegie Mellon University
 
 제품군 요구 사항, 아키텍처 및 구성 요소는 해당 제품군의 제품 전반에 걸친 공통 기능 및 품질뿐만 아니라 제품 간의 변형도 다루어야 합니다. 명시적인 변형 메커니즘이 필요합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 159쪽](./pages/159.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p159)
 
 ## 160쪽 · 토론
 
@@ -3298,12 +2501,7 @@ Carnegie Mellon University
 
 다양한 메커니즘을 사용하여 다양한 구성 요소에 대해 가변성을 달성해야 하는 경우가 있습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 160쪽](./pages/160.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/113-160-engineering.md#p160)
 
 ## 161쪽 · 소프트웨어 제품군
 
@@ -3315,12 +2513,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 161쪽](./pages/161.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p161)
 
 ## 162쪽 · 세션 3 목표
 
@@ -3331,12 +2524,7 @@ Software Engineering Institute Carnegie Mellon University
 
 - 범위 정의 –형상 관리 –측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 162쪽](./pages/162.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p162)
 
 ## 163쪽 · 세션 3 목차
 
@@ -3348,23 +2536,13 @@ Software Engineering Institute Carnegie Mellon University
 
 측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 163쪽](./pages/163.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p163)
 
 ## 164쪽 · 기술경영실무분야 ‑ 1
 
 기술 관리 실무 영역은 핵심 자산 및 제품의 생성 및 발전을 관리하는 데 필요한 영역입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 164쪽](./pages/164.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p164)
 
 ## 165쪽 · 기술경영실무분야 ‑ 2
 
@@ -3384,12 +2562,7 @@ Software Engineering Institute Carnegie Mellon University
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 165쪽](./pages/165.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p165)
 
 ## 166쪽 · 세션 3 목차
 
@@ -3401,12 +2574,7 @@ Software Engineering Institute Carnegie Mellon University
 
 측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 166쪽](./pages/166.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p166)
 
 ## 167쪽 · 범위 정의
 
@@ -3416,12 +2584,7 @@ Software Engineering Institute Carnegie Mellon University
 
 기존 개발에서 범위 지정은 일반적으로 요구 사항 엔지니어링 활동의 서곡으로 비공식적으로 수행됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 167쪽](./pages/167.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p167)
 
 ## 168쪽 · 범위 지정: 제품군의 독특한 측면 ‑ 1
 
@@ -3439,12 +2602,7 @@ Software Engineering Institute Carnegie Mellon University
 - 제품군 접근 방식으로 이어진 비즈니스 목표 예상되는 미래 기술을 식별하는
 - 기술 예측
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 168쪽](./pages/168.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p168)
 
 ## 169쪽 · 범위 지정: 제품군의 독특한 측면 ‑ 2
 
@@ -3463,12 +2621,7 @@ Software Engineering Institute Carnegie Mellon University
 
 처음에는 가능한 많은 시스템이 "최첨단"에 있을 것입니다. 즉, "인/아웃" 결정은 사례별로 이루어져야 함을 의미합니다. 그건 건강해요.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 169쪽](./pages/169.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p169)
 
 ## 170쪽 · 범위 지정: 제품군의 독특한 측면 ‑ 3
 
@@ -3478,12 +2631,7 @@ a: 가능한 모든 제품의 공간 b: 초기의 대략적인 "인/아웃" 결�
 
 시간이 지남에 따라 많은 제품이 교두에 나타나면 대응적으로 범위를 조정해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 170쪽](./pages/170.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p170)
 
 ## 171쪽 · 사전에 범위 조정
 
@@ -3506,12 +2654,7 @@ a: 가능한 모든 제품의 공간 b: 초기의 대략적인 "인/아웃" 결�
 - 단방향 호출기용 소프트웨어 제품군을 개발했습니다.
 - 인접한 양방향 호출기 시장을 확인하고 두 제품에 같은 제품군 아키텍처를 적용했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 171쪽](./pages/171.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p171)
 
 ## 172쪽 · 범위 지정: 적용 예 ‑ 1
 
@@ -3530,12 +2673,7 @@ What to Build 패턴 적용(이 과정의 3부, 세션 4에서 설명)
 
 - 제품군에 영향을 미치거나 영향을 받는 중요한 개체를 묘사합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 172쪽](./pages/172.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p172)
 
 ## 173쪽 · 범위 지정: 적용 예 ‑ 2
 
@@ -3605,12 +2743,7 @@ What to Build 패턴 적용(이 과정의 3부, 세션 4에서 설명)
 
 = 하위 시스템
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 173쪽](./pages/173.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p173)
 
 ## 174쪽 · 범위 지정: 적용 예 ‑ 3
 
@@ -3631,12 +2764,7 @@ What to Build 패턴 적용(이 과정의 3부, 세션 4에서 설명)
 
 - 제품군의 제품과 사용자 또는 시스템 상호 작용을 설명합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 174쪽](./pages/174.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p174)
 
 ## 175쪽 · 범위 지정: 적용 예 ‑ 4
 
@@ -3682,12 +2810,7 @@ What to Build 패턴 적용(이 과정의 3부, 세션 4에서 설명)
 
 베이스 추가
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 175쪽](./pages/175.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p175)
 
 ## 176쪽 · 범위 지정: 적용 예 ‑ 5
 
@@ -3703,12 +2826,7 @@ PuLSE‑Eco(DeBaud 및 Schmid)는 제품군의 범위를 결정하는 방법입�
 
 - 이점 분석은 특성 및 평가 정보를 수집하고 제품군의 범위를 결정합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 176쪽](./pages/176.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p176)
 
 ## 177쪽 · 범위 지정: 실무 위험
 
@@ -3722,12 +2840,7 @@ PuLSE‑Eco(DeBaud 및 Schmid)는 제품군의 범위를 결정하는 방법입�
 
 이러한 위험은 시장 요구에 만성적으로 대응할 수 없는 무능력과 제품군의 조기 고장으로 이어질 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 177쪽](./pages/177.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p177)
 
 ## 178쪽 · 범위 지정: 추가 자료용
 
@@ -3745,23 +2858,13 @@ PuLSE‑Eco(DeBaud 및 Schmid)는 제품군의 범위를 결정하는 방법입�
 
 \[위디 1996a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 178쪽](./pages/178.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p178)
 
 ## 179쪽 · 토론
 
 범위 정의는 제품군 요구 사항 사양과 어떤 면에서 비슷하거나 다른가요?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 179쪽](./pages/179.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p179)
 
 ## 180쪽 · 세션 3 목차
 
@@ -3773,12 +2876,7 @@ PuLSE‑Eco(DeBaud 및 Schmid)는 제품군의 범위를 결정하는 방법입�
 
 측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 180쪽](./pages/180.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p180)
 
 ## 181쪽 · 구성 관리 ‑ 1
 
@@ -3790,12 +2888,7 @@ CM을 사용하면 설계, 구현, 테스트, 기준 설정, 구축, 릴리스 �
 
 CM은 다양한 버전의 아티팩트 존재로 인해 발생하는 혼란과 오류를 제거하기 위한 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 181쪽](./pages/181.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p181)
 
 ## 182쪽 · 구성 관리 ‑ 2
 
@@ -3810,12 +2903,7 @@ CM은 다양한 버전의 아티팩트 존재로 인해 발생하는 혼란과 �
 
 이러한 정책과 표준은 조직의 모든 사람에게 CM 수행 방법을 알리는 CM 프로세스 또는 계획에 문서화되어 있습니다. 제품군용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 182쪽](./pages/182.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p182)
 
 ## 183쪽 · 구성 관리: 제품군의 독특한 측면 ‑ 1
 
@@ -3837,12 +2925,7 @@ CM
 
 CM은 단일 시스템용 CM의 다차원 버전입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 183쪽](./pages/183.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p183)
 
 ## 184쪽 · 구성 관리: 제품군의 독특한 측면 ‑ 2
 
@@ -3854,12 +2937,7 @@ CM은 단일 시스템용 CM의 다차원 버전입니다.
 
 변경 사항을 도입하면 여러 제품의 여러 버전에 영향을 미칠 수 있으므로 영향 분석은 제품군 CM의 필수 부분입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 184쪽](./pages/184.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p184)
 
 ## 185쪽 · 구성 관리: 제품군의 독특한 측면 ‑ 3
 
@@ -3875,12 +2953,7 @@ CM은 단일 시스템용 CM의 다차원 버전입니다.
 
 - 구성 및 작업 공간 관리: 구성 및 작업 공간 관리는 구성이 무엇인지 지정합니다. CM 계획을 위한
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 185쪽](./pages/185.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p185)
 
 ## 186쪽 · 구성 관리: 적용 예 ‑ 1
 
@@ -3893,12 +2966,7 @@ IEEE/ANSI 표준
 - SCM 패턴
 - 지식 공학에서 제품군의 제품 파생 문제까지 구성 모델 개념을 적용합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 186쪽](./pages/186.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p186)
 
 ## 187쪽 · 구성 관리: 적용 예 ‑ 2
 
@@ -3922,12 +2990,7 @@ CMMI 단계
 
 기준선.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 187쪽](./pages/187.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p187)
 
 ## 188쪽 · 구성 관리: 실무 위험
 
@@ -3942,12 +3005,7 @@ CMMI 단계
 - 충분하지 않은 강력한 도구 지원
 - CM 관리자가 제품군 CM의 도구 기능이나 특별한 요구 사항을 이해하지 못함
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 188쪽](./pages/188.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p188)
 
 ## 189쪽 · 구성 관리: 를 참조하세요.
 
@@ -3961,23 +3019,13 @@ CMMI 단계
 
 \[레온 2005a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 189쪽](./pages/189.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p189)
 
 ## 190쪽 · 토론
 
 CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 190쪽](./pages/190.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p190)
 
 ## 191쪽 · 세션 3 목차
 
@@ -3989,12 +3037,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 191쪽](./pages/191.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p191)
 
 ## 192쪽 · 측정 및 추적
 
@@ -4017,12 +3060,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 1.개시 단계 2.성능 단계
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 192쪽](./pages/192.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p192)
 
 ## 193쪽 · 측정 및 추적: 제품군의 독특한 측면 ‑ 1
 
@@ -4035,12 +3073,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 - 제품 개발 전체 제품군의
 - 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 193쪽](./pages/193.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p193)
 
 ## 194쪽 · 측정 및 추적: 제품군의 독특한 측면 ‑ 2
 
@@ -4062,12 +3095,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 제품의 품질 제품 개발자의 효율성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 194쪽](./pages/194.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p194)
 
 ## 195쪽 · 측정 및 추적: 제품군의 독특한 측면 ‑ 3
 
@@ -4079,12 +3107,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 - 핵심 자산의 개발 및 진화와 관련된 비용 측정
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 195쪽](./pages/195.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p195)
 
 ## 196쪽 · 측정 및 추적: 제품군의 독특한 측면 ‑ 4
 
@@ -4108,12 +3131,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 기회
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 196쪽](./pages/196.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p196)
 
 ## 197쪽 · 측정 및 추적: 적용 예 ‑ 1
 
@@ -4131,12 +3149,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 10. 취할 조치와 그 방법을 포함하는 측정 계획을 수립합니다. 측정값이 검증됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 197쪽](./pages/197.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p197)
 
 ## 198쪽 · 측정 및 추적: 적용 예 ‑ 2
 
@@ -4153,12 +3166,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 측정 기반 재사용 모델을 사용합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 198쪽](./pages/198.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p198)
 
 ## 199쪽 · 측정 및 추적: 실무 위험
 
@@ -4188,12 +3196,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 - 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 199쪽](./pages/199.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p199)
 
 ## 200쪽 · 측정 및 추적: 를 참조하세요.
 
@@ -4205,12 +3208,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 \[주브로 2003a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 200쪽](./pages/200.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p200)
 
 ## 201쪽 · 토론
 
@@ -4218,12 +3216,7 @@ CM 도구와 CM 프로세스의 관계는 무엇입니까?
 
 2. 일부 지표는 역효과를 낼 수 있습니다. 자신의 회사가 버그를 발견한 직원에게 급여를 지급한다는 소식을 듣고 자신의 칸막이로 가서 "나 자신에게 새 차를 만들어주는" 딜버트 만화 캐릭터를 생각해 보십시오. 잘못된 행동을 조장할 수 있는 측정항목은 무엇인가요? 이 경우 상황을 해결하기 위해 '발견된 버그 수' 대신 무엇을 측정하시겠습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 201쪽](./pages/201.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p201)
 
 ## 202쪽 · 세션 3 요약
 
@@ -4237,12 +3230,7 @@ CM은 단일 시스템 개발보다 제품군이 더 복잡합니다.
 
 제품군에 대한 측정 및 추적 활동은 세 가지 필수 제품군 활동에 대한 정보를 제공해야 한다는 점에서 단일 시스템 개발의 활동과 다릅니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 202쪽](./pages/202.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/161-202-technical-management.md#p202)
 
 ## 203쪽 · 소프트웨어 제품군
 
@@ -4254,12 +3242,7 @@ Software Eng Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 203쪽](./pages/203.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p203)
 
 ## 204쪽 · 세션 4 목표
 
@@ -4273,12 +3256,7 @@ Software Eng Carnegie Mellon University
 
 - 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 204쪽](./pages/204.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p204)
 
 ## 205쪽 · 세션 2 목차
 
@@ -4292,23 +3270,13 @@ Software Eng Carnegie Mellon University
 
 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 205쪽](./pages/205.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p205)
 
 ## 206쪽 · 조직경영 실무분야 ‑ 1
 
 조직 관리 실무 영역은 전체 소프트웨어 제품군 개발 활동을 조율하는 데 필요한 영역입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 206쪽](./pages/206.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p206)
 
 ## 207쪽 · 조직경영 실무분야 ‑ 2
 
@@ -4316,12 +3284,7 @@ Software Eng Carnegie Mellon University
 
 자금 조달 도입 및 제도화 시장 분석 운영 조직 계획 조직 위험 관리 조직 구조화 기술 예측 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 207쪽](./pages/207.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p207)
 
 ## 208쪽 · 세션 2 목차
 
@@ -4335,12 +3298,7 @@ Software Eng Carnegie Mellon University
 
 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 208쪽](./pages/208.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p208)
 
 ## 209쪽 · 도입 및 제도화
 
@@ -4358,12 +3316,7 @@ Software Eng Carnegie Mellon University
 - 만을 연결하는
 - 만을 연결하다
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 209쪽](./pages/209.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p209)
 
 ## 210쪽 · 출시 및 제도화: 제품군의 독특한 측면 ‑ 1
 
@@ -4376,12 +3329,7 @@ Software Eng Carnegie Mellon University
 - 목표는 작동 가능한 제품군을 갖추는 것입니다.
 - 채택 계획은 조직의 모든 부분이 고도로 단계적인 방식으로 제품군 기능을 채택하는 방법을 보여줍니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 210쪽](./pages/210.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p210)
 
 ## 211쪽 · 출시 및 제도화: 제품군의 독특한 측면 ‑ 2
 
@@ -4391,12 +3339,7 @@ Software Eng Carnegie Mellon University
 
 간단히 말해서, 출시 및 제도화에는 모든 실무 영역을 적절한 방식으로 배치하는 것이 포함됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 211쪽](./pages/211.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p211)
 
 ## 212쪽 · 출시 및 제도화: 적용 예 ‑ 1
 
@@ -4404,12 +3347,7 @@ SEI 채택 팩토리 패턴(이 과정의 3부, 세션 6에 설명됨)은 제품
 
 SEI IDEAL 모델 또는 IDEAL 모델과 Adoption Factory 패턴을 함께 사용합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 212쪽](./pages/212.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p212)
 
 ## 213쪽 · 출시 및 제도화: 적용 예 ‑ 2
 
@@ -4467,12 +3405,7 @@ SEI IDEAL 모델 또는 IDEAL 모델과 Adoption Factory 패턴을 함께 사용
 
 SM IDEAL은 Carnegie Mellon University의 서비스 마크입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 213쪽](./pages/213.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p213)
 
 ## 214쪽 · 출시 및 제도화: 예시 사례 ‑ 3
 
@@ -4489,12 +3422,7 @@ SM IDEAL은 Carnegie Mellon University의 서비스 마크입니다.
 
 먼저 가벼운 접근 방식을 사용하십시오.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 214쪽](./pages/214.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p214)
 
 ## 215쪽 · 출시 및 제도화: 예시 사례 ‑ 4
 
@@ -4511,12 +3439,7 @@ SM IDEAL은 Carnegie Mellon University의 서비스 마크입니다.
 
 SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비스 마크입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 215쪽](./pages/215.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p215)
 
 ## 216쪽 · 출시 및 제도화: 연습 위험 ‑ 1
 
@@ -4525,12 +3448,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - 로 인해 제품군이 비즈니스 목표를 달성하지 못함
 - 조직이 제품군 접근 방식을 거부하게 만듭니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 216쪽](./pages/216.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p216)
 
 ## 217쪽 · 출시 및 제도화: 연습 위험 ‑ 2
 
@@ -4551,12 +3469,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - 부적절한 교육 등을 통한 비효율적인 정보 전파
 - 신흥 커뮤니티 부족
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 217쪽](./pages/217.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p217)
 
 ## 218쪽 · 출시 및 제도화: 를 참조하세요.
 
@@ -4580,12 +3493,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 \[반데르린덴 2004a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 218쪽](./pages/218.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p218)
 
 ## 219쪽 · 토론
 
@@ -4595,12 +3503,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 3. 때때로 성공적으로 출시된 제품군이 제도화되지 못하는 경우가 있습니다. 왜 그런 일이 일어날까요?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 219쪽](./pages/219.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p219)
 
 ## 220쪽 · 세션 2 목차
 
@@ -4614,12 +3517,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 220쪽](./pages/220.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p220)
 
 ## 221쪽 · 조직 구조화
 
@@ -4627,12 +3525,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 전통적인 구조에서는 단일 팀이 제품의 모든 측면을 총괄적으로 책임지는 경우가 많습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 221쪽](./pages/221.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p221)
 
 ## 222쪽 · 조직 구조화: 제품군의 독특한 측면 ‑ 1
 
@@ -4658,12 +3551,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 - 새로운 트렌드와 기술을 예측합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 222쪽](./pages/222.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p222)
 
 ## 223쪽 · 조직 구조화: 제품군의 독특한 측면 ‑ 2
 
@@ -4681,12 +3569,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - 핵심 자산의 변동성
 - 병렬 또는 순차 제품 개발
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 223쪽](./pages/223.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p223)
 
 ## 224쪽 · 조직 구조화: 제품군의 독특한 측면 ‑ 3
 
@@ -4701,12 +3584,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 조직 구조와 운영 개념은 긴밀하게 조정되고 상호 지원되어야 합니다. 둘 다 시간이 지남에 따라 발전할 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 224쪽](./pages/224.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p224)
 
 ## 225쪽 · 조직 구조화: 적용 예 ‑ 1
 
@@ -4728,12 +3606,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 제품 1
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 225쪽](./pages/225.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p225)
 
 ## 226쪽 · 조직 구조화: 적용 예 ‑ 2
 
@@ -4763,12 +3636,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 사업부
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 226쪽](./pages/226.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p226)
 
 ## 227쪽 · 조직 구조화: 예시 사례 ‑ 3
 
@@ -4802,12 +3670,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 유닛
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 227쪽](./pages/227.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p227)
 
 ## 228쪽 · 조직 구조화: 예시 사례 ‑ 4
 
@@ -4851,12 +3714,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 유닛
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 228쪽](./pages/228.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p228)
 
 ## 229쪽 · 조직 구조화: 예시 사례 ‑ 5
 
@@ -4876,12 +3734,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 하이브리드 접근 방식: 구성 요소 대표가 있는 소규모 분산 코어 그룹 분산 또는 전 세계적으로 분산된 조직을 위한
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 229쪽](./pages/229.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p229)
 
 ## 230쪽 · 조직 구조화:
 
@@ -4895,12 +3748,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 - 조직 내에서 "오픈 소스 철학"을 준수하는 분산 팀이 구축한 핵심 자산과 제품을 갖춘 분산 제품군 관리 및 아키텍처 팀
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 230쪽](./pages/230.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p230)
 
 ## 231쪽 · 조직 구조화: 실무 위험 ‑ 1
 
@@ -4912,12 +3760,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 너무 자주 재구성함
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 231쪽](./pages/231.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p231)
 
 ## 232쪽 · 조직 구조화: 실무 위험 ‑ 2
 
@@ -4937,12 +3780,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 운영 개념을 수반하지 않고 조직 구조 설정
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 232쪽](./pages/232.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p232)
 
 ## 233쪽 · 조직 구조화: 를 참조하세요.
 
@@ -4952,12 +3790,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 \[제이콥슨 1997a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 233쪽](./pages/233.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p233)
 
 ## 234쪽 · 토론
 
@@ -4965,12 +3798,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 2. 조건은 시간이 지남에 따라 변경됩니다. 새로운 조직 구조를 채택해야 할 시기가 되었음을 알려주기 위해 어떤 메커니즘을 마련하시겠습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 234쪽](./pages/234.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p234)
 
 ## 235쪽 · 세션 2 목차
 
@@ -4984,12 +3812,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 235쪽](./pages/235.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/203-235-organization.md#p235)
 
 ## 236쪽 · 사업 타당성 분석 구축 ‑ 1
 
@@ -5011,12 +3834,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 - 성공을 어떻게 측정합니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 236쪽](./pages/236.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p236)
 
 ## 237쪽 · 사업 타당성 분석 구축 ‑ 2
 
@@ -5032,12 +3850,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - 진행 제안 개발 중
 - 거래 종료
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 237쪽](./pages/237.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p237)
 
 ## 238쪽 · 사업 타당성 분석 구축: 제품군의 독특한 측면 ‑ 1
 
@@ -5052,12 +3865,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 사업 타당성 분석는 도메인 지식, 제품군 범위, 시장 분석 및 현재 기술 동향에서 얻은 사실과 가정을 반영합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 238쪽](./pages/238.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p238)
 
 ## 239쪽 · 사업 타당성 분석 구축: 제품군의 독특한 측면 ‑ 2
 
@@ -5091,12 +3899,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 기본 제품군의 경제성이 사업 타당성 분석에 영향을 미칩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 239쪽](./pages/239.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p239)
 
 ## 240쪽 · 사업 타당성 분석 구축: 제품군의 독특한 측면 ‑ 3
 
@@ -5106,12 +3909,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 
 또한 사업 타당성 분석는 제품 개발 및 발전 단계에서 리소스를 지시하거나 리디렉션하는 결정을 지원합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 240쪽](./pages/240.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p240)
 
 ## 241쪽 · 사업 타당성 분석 구축: 적용 예 ‑ 1
 
@@ -5124,12 +3922,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - COPLIMO: 주로 COCOMO(Constructive COst MODEL)를 기반으로 하는 건설적인 제품군 투자 모델
 - SIMPLE: 제품군 경제학을 위한 구조화된 직관적 모델
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 241쪽](./pages/241.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p241)
 
 ## 242쪽 · 사업 타당성 분석 구축: 적용 예 ‑ 2 제품군 경제학을 위한
 
@@ -5140,12 +3933,7 @@ SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비�
 - 제품군 비용은 네 가지 비용 함수로 그룹화할 수 있습니다. –Corg – 현재 조직을 제품군 조직으로 전환하는 데 드는 비용 –Ccab – 핵심 자산 생성 비용 –Cunique – 각 제품의 고유한 부분을 만드는 데 드는 비용 –Creuse – 제품에 사용되는 핵심 자산을 이해하는 비용
 - 이러한 함수는 제품군에서 제품 개발 비용을 모델링하는 데 사용되는 함수를 정의하는 데 사용할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 242쪽](./pages/242.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p242)
 
 ## 243쪽 · 사업 타당성 분석 구축: 적용 예 ‑ 3
 
@@ -5167,11 +3955,11 @@ n
 
 C
 
-
++
 
-
++
 
-
++
 
 재사용
 
@@ -5181,7 +3969,7 @@ C
 
 조직
 
-
+∑
 
 i
 
@@ -5197,16 +3985,11 @@ i
 
 ()
 
-
+=
 
 제품군의 힘은 가능한 한 많은 비용을 합계에서 고정 비용 표현으로 이동시키는 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 243쪽](./pages/243.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p243)
 
 ## 244쪽 · 사업 타당성 분석 구축: 적용 예 ‑ 4
 
@@ -5232,11 +4015,11 @@ C
 
 C
 
-
++
 
-
++
 
-
++
 
 재사용
 
@@ -5246,7 +4029,7 @@ C
 
 조직
 
-
+∑
 
 i
 
@@ -5262,7 +4045,7 @@ i
 
 ()
 
-
+=
 
 누적 비용
 
@@ -5276,12 +4059,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 미국 매사추세츠주 레딩, Addison‑Wesley, 1999.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 244쪽](./pages/244.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p244)
 
 ## 245쪽 · 사업 타당성 분석 구축: 실무 위험
 
@@ -5297,12 +4075,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 - 관리 우유부단
 - 조직의 목표와 요구 사항의 변화(움직이는 목표물을 맞추려고 노력함)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 245쪽](./pages/245.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p245)
 
 ## 246쪽 · 사업 타당성 분석 구축: 추가 자료용
 
@@ -5324,12 +4097,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 \[Weiss 1991, pp. 45-49\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 246쪽](./pages/246.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p246)
 
 ## 247쪽 · 토론
 
@@ -5337,12 +4105,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 2.사업 타당성 분석는 제품군 범위 지정과 어떤 관련이 있습니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 247쪽](./pages/247.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p247)
 
 ## 248쪽 · 세션 2 목차
 
@@ -5356,12 +4119,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 자금 조달
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 248쪽](./pages/248.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p248)
 
 ## 249쪽 · 펀딩 ‑ 1
 
@@ -5376,12 +4134,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 - 한 고객의 요구 사항을 충족하기 위해 특별히 제작된 제품의 경우 일반적으로 고객이 자금을 제공합니다.
 - 제품 유지 관리 자금은 개발 자금 조달 자금과 다른 출처에서 나올 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 249쪽](./pages/249.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p249)
 
 ## 250쪽 · 펀딩 ‑ 2
 
@@ -5389,12 +4142,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 적정 금액이 배분되어 제품 완성을 통한 안정적인 자금 조달이 가능하도록 좋은 견적이 필요합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 250쪽](./pages/250.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p250)
 
 ## 251쪽 · 자금 조달: 제품군의 독특한 측면 ‑ 1
 
@@ -5410,12 +4158,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 - 생산 인프라 구축
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 251쪽](./pages/251.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p251)
 
 ## 252쪽 · 자금 조달: 제품군의 독특한 측면 ‑ 2
 
@@ -5433,12 +4176,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 필요한 자금의 규모는 제품군의 사업 타당성 분석에서 정의되어야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 252쪽](./pages/252.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p252)
 
 ## 253쪽 · 자금 조달: 적용 예 ‑ 1
 
@@ -5458,21 +4196,11 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 - 수수료
 - 비례 배분된 비용 회수
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 253쪽](./pages/253.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p253)
 
 ## 254쪽 · 자금 조달: 적용 예 ‑ 2
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 254쪽](./pages/254.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p254)
 
 ## 255쪽 · 자금 조달: 실무 위험
 
@@ -5486,12 +4214,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 - 전략적 초점 부족
 - 자금 부족
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 255쪽](./pages/255.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p255)
 
 ## 256쪽 · 세션 4 요약
 
@@ -5507,12 +4230,7 @@ Weiss, D. M. &amp; Lai, C. T. R. 소프트웨어 제품군 엔지니어링: 제�
 
 소프트웨어 제품군에 대한 자금 조달 모델은 중요하고 핵심적입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 256쪽](./pages/256.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/236-256-business-case.md#p256)
 
 ## 257쪽 · 소프트웨어 제품군
 
@@ -5522,12 +4240,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 257쪽](./pages/257.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p257)
 
 ## 258쪽 · 코스 구조
 
@@ -5541,12 +4254,7 @@ Software Engineering Institute Carnegie Mellon University
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 258쪽](./pages/258.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p258)
 
 ## 259쪽 · 세션 1 목표
 
@@ -5560,12 +4268,7 @@ Software Engineering Institute Carnegie Mellon University
 - 교훈
 - 현재 커민스 상태
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 259쪽](./pages/259.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p259)
 
 ## 260쪽 · 세션 1 목차
 
@@ -5579,12 +4282,7 @@ Software Engineering Institute Carnegie Mellon University
 
 커민스의 결과
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 260쪽](./pages/260.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p260)
 
 ## 261쪽 · 프레임워크 검토
 
@@ -5676,12 +4374,7 @@ Software Engineering Institute Carnegie Mellon University
 
 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 261쪽](./pages/261.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p261)
 
 ## 262쪽 · 프레임워크 검토
 
@@ -5775,25 +4468,15 @@ V4와의 차이점 핵심:
 
 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 262쪽](./pages/262.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p262)
 
 ## 263쪽 · 딜레마: 29개 실무 영역을 어떻게 적용합니까?
 
-조직은 여전히   실천 영역을 활용하는 방법을 파악해야 합니다.
+조직은 여전히 실천 영역을 활용하는 방법을 파악해야 합니다.
 
 29는 큰 숫자입니다!
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 263쪽](./pages/263.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p263)
 
 ## 264쪽 · 이를 실현하는 데 도움
 
@@ -5825,12 +4508,7 @@ V4와의 차이점 핵심:
 
 프로브
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 264쪽](./pages/264.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p264)
 
 ## 265쪽 · 사례 연구
 
@@ -5854,12 +4532,7 @@ Salion, Inc. – CMU/SEI-2002-TR-038 http://www.sei.cmu.edu/publications/documen
 
 http://www.sei.cmu.edu/publications/documents/05.reports/05tr019.html
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 265쪽](./pages/265.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p265)
 
 ## 266쪽 · 세션 1 목차
 
@@ -5873,12 +4546,7 @@ http://www.sei.cmu.edu/publications/documents/05.reports/05tr019.html
 
 커민스의 결과
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 266쪽](./pages/266.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p266)
 
 ## 267쪽 · 커민스, Inc.
 
@@ -5890,12 +4558,7 @@ http://www.sei.cmu.edu/publications/documents/05.reports/05tr019.html
 
 연간 매출 70억 달러 복잡한 변형이 있는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 267쪽](./pages/267.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p267)
 
 ## 268쪽 · 도메인
 
@@ -5913,12 +4576,7 @@ http://www.sei.cmu.edu/publications/documents/05.reports/05tr019.html
 
 - 센서, 플랫폼 및 요구 사항이 다릅니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 268쪽](./pages/268.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p268)
 
 ## 269쪽 · 1993년 커민스에는 문제가 있었습니다.
 
@@ -5933,12 +4591,7 @@ Ron Temple(담당 부사장)은 새 프로젝트를 처리하려면 40명의 엔
 
 Temple은 이것이 사업을 할 수 있는 방법이 아니라는 것을 깨달았습니다. 1994년 5월 그는 모든 프로젝트를 중단했다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 269쪽](./pages/269.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p269)
 
 ## 270쪽 · 세션 1 목차
 
@@ -5952,12 +4605,7 @@ Temple은 이것이 사업을 할 수 있는 방법이 아니라는 것을 깨�
 
 커민스의 결과
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 270쪽](./pages/270.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p270)
 
 ## 271쪽 · 첫 번째 단계
 
@@ -5967,12 +4615,7 @@ Temple은 주요 프로젝트에서 직원을 분할했습니다.
 - 나머지 절반은 핵심 자산을 활용하여 제품을 생산하는 파일럿 프로젝트가 되었습니다.
 - 나머지 프로젝트의 직원은 교육을 받았거나 검토자로 활동했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 271쪽](./pages/271.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p271)
 
 ## 272쪽 · 사업 타당성 검토서 작성
 
@@ -5988,12 +4631,7 @@ Temple은 주요 프로젝트에서 직원을 분할했습니다.
 - 위험 감소
 - 더 높은 고객 만족도
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 272쪽](./pages/272.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p272)
 
 ## 273쪽 · 실행 단계
 
@@ -6011,12 +4649,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 6. 후속 제품을 출시하고 워크플로우와 도구 세트를 지속적으로 개선합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 273쪽](./pages/273.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p273)
 
 ## 274쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6042,12 +4675,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 274쪽](./pages/274.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p274)
 
 ## 275쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6075,12 +4703,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 275쪽](./pages/275.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p275)
 
 ## 276쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6110,12 +4733,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 276쪽](./pages/276.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p276)
 
 ## 277쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6147,12 +4765,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 277쪽](./pages/277.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p277)
 
 ## 278쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6186,12 +4799,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 278쪽](./pages/278.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p278)
 
 ## 279쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6227,12 +4835,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 관련 도메인 이해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 279쪽](./pages/279.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p279)
 
 ## 280쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6256,12 +4859,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 280쪽](./pages/280.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p280)
 
 ## 281쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6287,12 +4885,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 281쪽](./pages/281.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p281)
 
 ## 282쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6320,12 +4913,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 282쪽](./pages/282.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p282)
 
 ## 283쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6355,12 +4943,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 283쪽](./pages/283.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p283)
 
 ## 284쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6392,12 +4975,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 284쪽](./pages/284.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p284)
 
 ## 285쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6431,12 +5009,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 도구 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 285쪽](./pages/285.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p285)
 
 ## 286쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6470,12 +5043,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 286쪽](./pages/286.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p286)
 
 ## 287쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6511,12 +5079,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 287쪽](./pages/287.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p287)
 
 ## 288쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6554,12 +5117,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 288쪽](./pages/288.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p288)
 
 ## 289쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6599,12 +5157,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 289쪽](./pages/289.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p289)
 
 ## 290쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6646,12 +5199,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 290쪽](./pages/290.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p290)
 
 ## 291쪽 · 실행 단계를 실무 영역으로 삼음
 
@@ -6695,12 +5243,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 \* 모든 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 291쪽](./pages/291.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/257-291-cummins-launch.md#p291)
 
 ## 292쪽 · 세션 1 목차
 
@@ -6714,12 +5257,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 커민스의 결과
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 292쪽](./pages/292.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p292)
 
 ## 293쪽 · 핵심 자산 구축 ‑ 1
 
@@ -6731,12 +5269,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 - 필요한 신뢰성과 안정성을 입증했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 293쪽](./pages/293.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p293)
 
 ## 294쪽 · 핵심 자산 구축 ‑ 2
 
@@ -6752,12 +5285,7 @@ Cummins는 제품군 출시를 6단계 작업으로 보았습니다.
 
 - 기능에는 가능성, 전달 시기 및 상대적 우선순위가 할당되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 294쪽](./pages/294.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p294)
 
 ## 295쪽 · 핵심 자산 구축 ‑ 3
 
@@ -6777,12 +5305,7 @@ Cummins는 모듈성과 다양한 기능 구현 모듈을 결합하는 능력에
 
 지루하고 시간이 많이 걸리는 작업입니다. 또한 아키텍처 가변성 메커니즘의 사용을 강제하는 구조를 제공했습니다.”
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 295쪽](./pages/295.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p295)
 
 ## 296쪽 · 조직 구조화
 
@@ -6795,12 +5318,7 @@ Cummins의 엔진은 크게 자동차, 산업, 발전으로 구분되며 각각 
 
 협력은 문화에 뿌리내려 있습니다. BU 관리자는 서로에 대해 "개인적인 약속"을 가지고 있습니다. 모두가 성공하지 않으면 누구도 성공할 수 없다는 것을 누구나 알고 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 296쪽](./pages/296.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p296)
 
 ## 297쪽 · 자금 조달
 
@@ -6812,12 +5330,7 @@ Cummins에서는 자금 조달 정책이 조직 구조가 작동하는 데 도�
 - 각 BU에는 매출에 비례하여 해당 예산의 일부가 청구됩니다.
 - 따라서 각 BU는 핵심 자산의 사용 여부에 관계없이 비용을 지불합니다. 따라서 핵심 자산을 사용하는 데 대한 모든 인센티브가 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 297쪽](./pages/297.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p297)
 
 ## 298쪽 · 조직/기술 기획
 
@@ -6833,12 +5346,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 
 - 이러한 회의는 부정행위를 방지합니다. 어떤 관리자도 핵심 자산 그룹을 우회하고 직접 구성요소를 구축할 수 있는 자원이 있다는 것을 인정하고 싶어하지 않습니다. Cummins의 문화에서 이는 자금이 초과된 프로젝트의 신호입니다!
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 298쪽](./pages/298.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p298)
 
 ## 299쪽 · Cummins의 기타 업무 분야
 
@@ -6858,12 +5366,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 - 표준 "식별/분석/계획/추적/제어" 모델
 - 기술 검토, 경영 검토 및 주간 조정 회의에서 해결되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 299쪽](./pages/299.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p299)
 
 ## 300쪽 · 세션 1 목차
 
@@ -6877,12 +5380,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 
 커민스의 결과
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 300쪽](./pages/300.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p300)
 
 ## 301쪽 · 커민스의 결과
 
@@ -6898,12 +5396,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 - 10가지 연료 시스템
 - 디젤 연료 또는 천연 가스
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 301쪽](./pages/301.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p301)
 
 ## 302쪽 · 정량 결과 ‑ 1
 
@@ -6915,12 +5408,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 
 소프트웨어 품질은 사상 최고 수준이며 Cummins는 이를 제품군 접근 방식에 기인합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 302쪽](./pages/302.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p302)
 
 ## 303쪽 · 정량 결과 ‑ 2
 
@@ -6930,12 +5418,7 @@ Cummins는 조직 구조가 작동하도록 만듭니다.
 
 Cummins 내에는 개발자가 더 이동성이 뛰어나고 따라서 더 가치 있다는 느낌이 널리 퍼져 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 303쪽](./pages/303.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p303)
 
 ## 304쪽 · 정량 결과 ‑ 3
 
@@ -7005,12 +5488,7 @@ ECM별 기능
 
 제품군 접근 방식 없이 이러한 유연성을 달성하려면 현재 직원의 3.6배가 필요했을 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 304쪽](./pages/304.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p304)
 
 ## 305쪽 · 정량결과 ‑ 4
 
@@ -7023,12 +5501,7 @@ Cummins 경영진은 신중하게 목표를 정한 변화를 수용한 역사를
 
 제품군 접근 방식을 통해 회사는 산업용 디젤 엔진 시장에 빠르게 진입하고 지배할 수 있었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 305쪽](./pages/305.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p305)
 
 ## 306쪽 · 배운 교훈 ‑ 1
 
@@ -7040,12 +5513,7 @@ Cummins는 효과적이고 위치가 좋은 챔피언(Temple) 덕분에 성공�
 
 개발자는 구성 관리가 중요하다는 점을 인식하고 요구 사항(테스트 사례)에서 추적을 유지할 것을 강력히 제안했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 306쪽](./pages/306.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p306)
 
 ## 307쪽 · 배운 교훈 ‑ 2
 
@@ -7055,12 +5523,7 @@ Cummins는 다양한 종류의 비용, 재사용 및 적합성 지표를 추적�
 
 사업부 전반에 걸쳐 요구 사항을 엔지니어링하는 것이 중요했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 307쪽](./pages/307.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p307)
 
 ## 308쪽 · 현황 ‑ 1
 
@@ -7075,12 +5538,7 @@ Cummins, Core II 제품군 출시
 - Core I과 마찬가지로 긴급 비즈니스 요구 사항이 아닙니다.
 - 보다는 오히려 조직이 더 잘할 수 있다는 성숙한 깨달음에서 비롯됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 308쪽](./pages/308.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p308)
 
 ## 309쪽 · 현황 ‑ 2
 
@@ -7099,12 +5557,7 @@ Core II가 목표를 달성하고 있습니다.
 
 - 훨씬 더 완전하고 성숙한 제품군 기능입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 309쪽](./pages/309.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p309)
 
 ## 310쪽 · 현황 ‑ 3
 
@@ -7123,12 +5576,7 @@ Core II 결과로 측정된 소프트웨어 제품군 접근 방식이 Cummins�
 - 더 이상 제품군 챔피언이 필요하지 않습니다.
 - 제품군 접근 방식은 커뮤니티 관행입니다. 모든 사람이 제품군 접근 방식의 챔피언입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 310쪽](./pages/310.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p310)
 
 ## 311쪽 · 세션 1 요약
 
@@ -7148,12 +5596,7 @@ Cummins의 제품군 출시 스토리는 다른 성공적인 노력에서 볼 �
 
 Cummins의 제품군 제도화 사례는 조직이 제품군 채택을 지속적이고 경쟁 우위로 전환할 수 있는 방법을 보여줍니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 311쪽](./pages/311.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/292-311-cummins-results.md#p311)
 
 ## 312쪽 · 소프트웨어 제품군
 
@@ -7169,12 +5612,7 @@ Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 312쪽](./pages/312.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p312)
 
 ## 313쪽 · 세션 2 목표
 
@@ -7187,12 +5625,7 @@ Carnegie Mellon University
 - 결과 CCT 노력을 통해 얻은
 - 교훈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 313쪽](./pages/313.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p313)
 
 ## 314쪽 · 세션 2 목차
 
@@ -7208,23 +5641,13 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 314쪽](./pages/314.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p314)
 
 ## 315쪽 · 배경
 
 제어 채널 툴킷(CCT)은 시운전된 지상 기반 우주선 명령 및 제어 시스템을 위한 소프트웨어 자산 기반입니다. 및 는 다른 업체(Raytheon Company)의 계약에 따라 제작되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 315쪽](./pages/315.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p315)
 
 ## 316쪽 · 제어 채널 ‑ 1
 
@@ -7241,12 +5664,7 @@ CCT의 초기 이점
 - 우주선 궤도와 자세를 관리합니다.
 - 임무 계획 수행
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 316쪽](./pages/316.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p316)
 
 ## 317쪽 · 제어 채널 ‑ 2
 
@@ -7254,12 +5672,7 @@ CCT의 초기 이점
 
 나머지는 일괄 처리 또는 오프라인 처리이며 계획이라고 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 317쪽](./pages/317.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p317)
 
 ## 318쪽 · 제어 채널: 실행 처리
 
@@ -7273,12 +5686,7 @@ CCT의 초기 이점
 - 원격 측정, 명령 및 기타 시스템 데이터를 보관합니다.
 - 온보드 프로세서 명령과 데이터 로딩 및 실행을 모델링합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 318쪽](./pages/318.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p318)
 
 ## 319쪽 · 제어 채널: 계획
 
@@ -7290,12 +5698,7 @@ CCT의 초기 이점
 
 이러한 기능에는 발사 및 초기 궤도 지원은 물론 궤도상 작업도 포함됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 319쪽](./pages/319.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p319)
 
 ## 320쪽 · CCT 컨셉
 
@@ -7308,12 +5711,7 @@ CCT는 원래 다음으로 구성된 "툴킷"으로 고안되었습니다.
 
 툴킷 개념은 소프트웨어 제품군 자산 기반으로 발전했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 320쪽](./pages/320.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p320)
 
 ## 321쪽 · CCT란 무엇입니까?
 
@@ -7327,12 +5725,7 @@ CCT는 다음으로 구성된 소프트웨어 제품군 자산 기반입니다.
 - 개발 환경 정의
 - 아키텍처 및 구성 요소 재사용을 위한 가이드
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 321쪽](./pages/321.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p321)
 
 ## 322쪽 · CCT 사용자
 
@@ -7340,12 +5733,7 @@ CCT 사용자는 제품을 만듭니다.
 
 CCT 사용자는 CCT 소프트웨어 자산을 사용하여 우주선 명령 및 제어 시스템을 구축하도록 정부 기관에서 의뢰한 개별 정부 계약자입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 322쪽](./pages/322.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p322)
 
 ## 323쪽 · 세 가지 필수 활동 및 CCT Raytheon의
 
@@ -7375,12 +5763,7 @@ CCT의
 
 ‑NRO
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 323쪽](./pages/323.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p323)
 
 ## 324쪽 · 조직 프로필: NRO
 
@@ -7389,12 +5772,7 @@ NRO
 - 국방 정찰 위성을 설계, 제작 및 운영합니다.
 - 전 세계의 잠재적인 문제 지점을 경고하고, 군사 작전 계획을 세우고, 환경을 모니터링할 수 있는 인텔리전스 제품을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 324쪽](./pages/324.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p324)
 
 ## 325쪽 · 조직 프로필: Raytheon
 
@@ -7412,12 +5790,7 @@ NRO는 CCT 개발의 주계약자로 Raytheon\*을 선택했습니다.
 
 Company와 합병되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 325쪽](./pages/325.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p325)
 
 ## 326쪽 · 조직 프로필: CCT 개발 팀
 
@@ -7431,12 +5804,7 @@ Raytheon CCT 팀
 
 - 에는 하청업체가 거의 없었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 326쪽](./pages/326.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p326)
 
 ## 327쪽 · 세션 2 목차
 
@@ -7452,12 +5820,7 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 327쪽](./pages/327.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p327)
 
 ## 328쪽 · 출시 실무 분야
 
@@ -7472,12 +5835,7 @@ CCT의 초기 이점
 
 이러한 실천 영역은 함께 "출시 및 제도화" 실천 영역의 시작 부분을 구성했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 328쪽](./pages/328.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p328)
 
 ## 329쪽 · CCT에 대한 사업 타당성 분석 구축 ‑ 1
 
@@ -7492,12 +5850,7 @@ CCT의 비즈니스 목표는 다음과 같습니다.
 
 는 상용 자산과 레거시 자산을 모두 통합할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 329쪽](./pages/329.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p329)
 
 ## 330쪽 · CCT에 대한 사업 타당성 분석 구축 ‑ 2
 
@@ -7508,12 +5861,7 @@ CCT의 비즈니스 목표는 다음과 같습니다.
 - 위험 및 완화 전략
 - 1997년부터 2009년까지 CCT를 사용하는 시스템의 전체 비용 절감 –개발: 18.2% 절감 –유지: 27.8% 절감
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 330쪽](./pages/330.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p330)
 
 ## 331쪽 · CCT에 대한 사업 타당성 분석 구축 ‑ 3
 
@@ -7527,12 +5875,7 @@ CCT의 비즈니스 목표는 다음과 같습니다.
 
 프로그램 스폰서는 위험을 크게 줄이고 향후 비용 절감을 약속한다는 비전을 갖고 있었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 331쪽](./pages/331.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p331)
 
 ## 332쪽 · 인수 전략
 
@@ -7544,12 +5887,7 @@ CCT 자산 기반은 미국 정부의 의뢰를 받았습니다.
 
 Raytheon은 상업적 파생물을 자유롭게 개발할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 332쪽](./pages/332.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p332)
 
 ## 333쪽 · 조직 구조화
 
@@ -7563,12 +5901,7 @@ CCT 노력에는 4개의 조직 그룹(이해관계자)이 참여했습니다.
 
 4.미래 CCT 사용자
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 333쪽](./pages/333.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p333)
 
 ## 334쪽 · 조직 구조화: Raytheon ‑ 1
 
@@ -7604,12 +5937,7 @@ CCT 노력에는 4개의 조직 그룹(이해관계자)이 참여했습니다.
 
 CCT 기준선 수정 및 강화; 응용 엔지니어 및 사용자와 협력하여 CCT 자산을 개선, 제공 및 유지 관리합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 334쪽](./pages/334.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p334)
 
 ## 335쪽 · 조직 구조화: Raytheon ‑ 2
 
@@ -7619,12 +5947,7 @@ CCT 개발은 각각을 담당하는 통합 개발 팀과 함께 6개의 중복�
 
 - 단계와 통합 팀은 반복을 명시적으로 만들었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 335쪽](./pages/335.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p335)
 
 ## 336쪽 · 조직 구조화: NRO
 
@@ -7640,12 +5963,7 @@ CCT를 위한 NRO의 조직 단위는 다음으로 구성된 CCT 프로그램 �
 
 - 아키텍처 워킹 그룹 – CCT 아키텍처와 관련된 문제에 대해 CCT 워킹 그룹에 조언
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 336쪽](./pages/336.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p336)
 
 ## 337쪽 · 조직 및 기술 계획 ‑ 1
 
@@ -7654,12 +5972,7 @@ NRO와 Raytheon은 CCT 계획에 협력했습니다.
 - 개발기간은 1997년 8월부터 1999년 12월까지였다.
 - 해결된 개발 계획 –NRO의 조직 관리 요구 사항 –Raytheon의 플로팅 및 추적에 대한 기술 관리 요구 사항 –Spacecraft C2의 요구 사항
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 337쪽](./pages/337.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p337)
 
 ## 338쪽 · 조직 및 기술 계획 ‑ 2
 
@@ -7673,12 +5986,7 @@ NRO와 Raytheon은 CCT 계획에 협력했습니다.
 
 - 종교적으로 업데이트되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 338쪽](./pages/338.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p338)
 
 ## 339쪽 · 작업 ‑ 1
 
@@ -7689,12 +5997,7 @@ NRO와 Raytheon은 CCT 계획에 협력했습니다.
 - CCT 노력은 프로세스 중심으로 이루어졌으며 사용 가능한 것(레거시 자산, 입증된 알고리즘 및 COTS 제품)을 활용했습니다.
 - 빈번한 기술 교류 회의, CCT 프로그램 사무국과의 주간 현황 회의, CCT 웹 사이트의 광범위한 사용이 있었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 339쪽](./pages/339.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p339)
 
 ## 340쪽 · 작업 ‑ 2
 
@@ -7709,12 +6012,7 @@ NRO는 명시적으로 문서화하기 위해 CCT 프로그램 개념 운영(CON
 - CCT 노력이 지원하려는 제품군과 어떻게 연결되는지 잠재적인 CCT 사용자와 협력하기 위한
 - 절차 및 기준
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 340쪽](./pages/340.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p340)
 
 ## 341쪽 · 세션 2 목차
 
@@ -7730,12 +6028,7 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 341쪽](./pages/341.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/312-341-cct-planning.md#p341)
 
 ## 342쪽 · CCT 소프트웨어 엔지니어링 프로세스 ‑ 1
 
@@ -7757,12 +6050,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 경험에 충실하다
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 342쪽](./pages/342.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p342)
 
 ## 343쪽 · CCT 소프트웨어 엔지니어링 프로세스 ‑ 2
 
@@ -7777,12 +6065,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 - 재사용 가이드 –구성요소
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 343쪽](./pages/343.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p343)
 
 ## 344쪽 · 도메인 분석 ‑ 1
 
@@ -7793,12 +6076,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 - 이를 제품군에 대한 일련의 공통 요구 사항으로 종합합니다.
 - 필수 용어 캡처
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 344쪽](./pages/344.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p344)
 
 ## 345쪽 · 도메인 분석 ‑ 2
 
@@ -7811,12 +6089,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 이 파티셔닝은 CCT 아키텍처의 논리적 보기에 대한 기초를 제공했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 345쪽](./pages/345.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p345)
 
 ## 346쪽 · 도메인 분석 ‑ 3
 
@@ -7832,12 +6105,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 설명
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 346쪽](./pages/346.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p346)
 
 ## 347쪽 · 아키텍처 ‑ 1
 
@@ -7851,12 +6119,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 않았습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 347쪽](./pages/347.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p347)
 
 ## 348쪽 · 아키텍처 ‑ 2
 
@@ -7870,12 +6133,7 @@ CCT 개발 노력은 6가지 주요 소프트웨어 엔지니어링 프로세스
 
 아키텍처 및 디자인 패턴을 풍부하게 사용한다는 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 348쪽](./pages/348.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p348)
 
 ## 349쪽 · 아키텍처 ‑ 3
 
@@ -7894,12 +6152,7 @@ CCT 아키텍처
 
 공유 파일에서 데이터를 읽고 쓰는 기능입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 349쪽](./pages/349.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p349)
 
 ## 350쪽 · 아키텍처 ‑ 4: CCT 실행 아키텍처
 
@@ -7935,12 +6188,7 @@ LRV
 
 서비스
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 350쪽](./pages/350.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p350)
 
 ## 351쪽 · 아키텍처 ‑ 5: CCT 계획 아키텍처
 
@@ -8034,12 +6282,7 @@ Store광고
 
 서비스
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 351쪽](./pages/351.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p351)
 
 ## 352쪽 · 아키텍처 ‑ 6: 변형 지원
 
@@ -8047,12 +6290,7 @@ Store광고
 
 1.동적 속성 2.템플릿 3.상속 4.매개변수화 5.함수 확장(콜백) 6.스크립팅
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 352쪽](./pages/352.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p352)
 
 ## 353쪽 · CCT 자산으로 제품 구축
 
@@ -8062,16 +6300,11 @@ Store광고
 
 3. 시스템 내 통신 인프라를 제공할 CORBA 공급업체를 선택하세요.
 
-4.보안 계층   또는 보안 게이트웨이를 추가하여 보안 요구 사항을 해결합니다. 5.CCT 구성 요소를 확장하고 변경하는 방법을 결정합니다.
+4.보안 계층 또는 보안 게이트웨이를 추가하여 보안 요구 사항을 해결합니다. 5.CCT 구성 요소를 확장하고 변경하는 방법을 결정합니다.
 
 6. 구성 요소를 실행 가능한 애플리케이션으로 패키징하고 원하는 시스템의 물리적 네트워크에 있는 노드에 할당합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 353쪽](./pages/353.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p353)
 
 ## 354쪽 · 아키텍처 평가
 
@@ -8085,12 +6318,7 @@ CCT의 경우 SAAM은 지상 기반 우주선 명령 및 제어 시스템의 사
 
 계획이나 실행 아키텍처 모두 수정하는 데 몇 사람‑개월 이상이 필요한 수정 가능성 문제를 드러내지 않았습니다. 계획된 증분의 개발 계획에 따른
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 354쪽](./pages/354.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p354)
 
 ## 355쪽 · 부품 엔지니어링
 
@@ -8105,12 +6333,7 @@ CCT의 경우 SAAM은 지상 기반 우주선 명령 및 제어 시스템의 사
 
 모델 및 제한사항은 재사용 가이드에 명시되어 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 355쪽](./pages/355.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p355)
 
 ## 356쪽 · 테스트 ‑ 1
 
@@ -8122,12 +6345,7 @@ CCT의 경우 SAAM은 지상 기반 우주선 명령 및 제어 시스템의 사
 
 - 그들은 도메인 사양의 사용 사례를 기반으로 테스트 계획과 사례를 구축했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 356쪽](./pages/356.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p356)
 
 ## 357쪽 · 테스트 ‑ 2
 
@@ -8139,12 +6357,7 @@ CCT는 네 가지 테스트 수준을 정의했습니다.
 3. 레벨 2: 테스트 아키텍처를 사용한 통합 테스트(비공식, 애플리케이션 엔지니어링에서 수행)
 4. 레벨 3: 시스템 수준 성능 요구 사항 검증(공식, 테스트 엔지니어링에 의해 수행)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 357쪽](./pages/357.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p357)
 
 ## 358쪽 · 테스트 ‑ 3
 
@@ -8162,12 +6375,7 @@ CCT는 네 가지 테스트 수준을 정의했습니다.
 
 우주선 C2 시스템
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 358쪽](./pages/358.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p358)
 
 ## 359쪽 · 테스트 ‑ 4
 
@@ -8179,12 +6387,7 @@ CCT는 네 가지 테스트 수준을 정의했습니다.
 
 테스트 엔지니어링 그룹은 CCT 개발 주기 전반과 모든 상설 회의에 참여했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 359쪽](./pages/359.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p359)
 
 ## 360쪽 · 문서
 
@@ -8200,12 +6403,7 @@ CCT는 네 가지 테스트 수준을 정의했습니다.
 - CCT 아키텍처 모델
 - CCT 재사용 가이드
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 360쪽](./pages/360.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p360)
 
 ## 361쪽 · 세션 2 목차
 
@@ -8221,12 +6419,7 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 361쪽](./pages/361.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p361)
 
 ## 362쪽 · 관리 관행 ‑ 1
 
@@ -8243,12 +6436,7 @@ Raytheon의 프로세스 정교함과 규율은 CCT의 기술 관리 활동을 �
 - 범위 정의
 - 테스트
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 362쪽](./pages/362.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p362)
 
 ## 363쪽 · 관리 관행 ‑ 2
 
@@ -8262,12 +6450,7 @@ Raytheon CCT 프로그램 관리자는 체계적이고 체계적이며 기술적
 
 NRO와 Raytheon 관리자(Ohlinger 및 Shaw)는 함께 CCT 팀에 보호막과 지원 환경을 제공했습니다. 그들은 CCT 제품군 개발 활동을 이끌었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 363쪽](./pages/363.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p363)
 
 ## 364쪽 · 세션 2 목차
 
@@ -8283,12 +6466,7 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 364쪽](./pages/364.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p364)
 
 ## 365쪽 · CCT 개발 노력
 
@@ -8296,12 +6474,7 @@ CCT는 정부 커뮤니티 내에서 획기적인 노력입니다.
 
 CCT는 1999년 12월 일정과 예산 범위 내에서 완료되었습니다. 는 뛰어난 위험과 뛰어난 조치가 없습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 365쪽](./pages/365.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p365)
 
 ## 366쪽 · 최초의 CCT 기반 제품 ‑ 1
 
@@ -8311,12 +6484,7 @@ CCT 덕분에 Spacecraft C2 프로그램은 개발 비용, 일정, 필수 작업
 
 - 성능: CCT를 사용하면 CCT 없이 예측된 결과보다 성능이 향상되었습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 366쪽](./pages/366.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p366)
 
 ## 367쪽 · 최초의 CCT 기반 제품 ‑ 2
 
@@ -8329,12 +6497,7 @@ CCT 덕분에 Spacecraft C2 프로그램은 개발 비용, 일정, 필수 작업
 
 - 전체 개발 시간 50% 단축 수정 요청을 충족하는 –유연성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 367쪽](./pages/367.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p367)
 
 ## 368쪽 · 최초의 CCT 기반 제품 ‑ 3
 
@@ -8348,12 +6511,7 @@ CCT는 처음에는 COTS 제품처럼 취급되었습니다. 교육이 필요하
 - 칭찬
 - 기존 단일 시스템 접근 방식보다 제품군 접근 방식으로 전문가 만족도가 더 높습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 368쪽](./pages/368.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p368)
 
 ## 369쪽 · 첫 번째 고객을 넘어
 
@@ -8365,12 +6523,7 @@ Raytheon은 다른 시스템에서 CCT 자산을 사용하고 있으며 다른 �
 
 다른 상업 조직은 CCT 자산에 액세스할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 369쪽](./pages/369.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p369)
 
 ## 370쪽 · 세션 2 목차
 
@@ -8386,12 +6539,7 @@ CCT의 초기 이점
 
 교훈과 이슈
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 370쪽](./pages/370.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p370)
 
 ## 371쪽 · 배운 교훈
 
@@ -8411,12 +6559,7 @@ CCT 노력 중에 많은 교훈을 얻었습니다. 일부는 다른 제품군 �
 - 교차 단위 팀이 작동합니다.
 - 실제 제품이 장점입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 371쪽](./pages/371.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p371)
 
 ## 372쪽 · 현황 ‑ 1
 
@@ -8431,12 +6574,7 @@ Raytheon은 이제 CCT 버전 8.0입니다.
 - 여러 기준을 추적하는 단일 유지 관리 노력이 있습니다.
 - CCT는 여전히 CORBA를 사용하지만 서비스로의 전환이 있습니다. CCT는 서비스 지향 접근 방식에 적합합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 372쪽](./pages/372.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p372)
 
 ## 373쪽 · 현황 ‑ 2
 
@@ -8454,12 +6592,7 @@ MMI(Man‑Machine Interface)를 생략하면 부작용이 발생했습니다.
 
 - CCT는 다른 잠재 고객에게 그 기능을 보여줄 "얼굴"이 없습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 373쪽](./pages/373.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p373)
 
 ## 374쪽 · 세션 2 요약
 
@@ -8472,12 +6605,7 @@ CCT는 다른 성공적인 노력에서 볼 수 있는 제품군의 성공적인
 - 강력한 건축 비전
 - 점진적인 개발 및 개선 접근 방식
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 374쪽](./pages/374.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/342-374-cct-engineering.md#p374)
 
 ## 375쪽 · 소프트웨어 제품군
 
@@ -8487,23 +6615,13 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 375쪽](./pages/375.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p375)
 
 ## 376쪽 · 세션 3 목표
 
 이 강의에서는 참가자들에게 Salion, Inc.가 제품군 개발 활동에 취한 접근 방식을 소개할 것입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 376쪽](./pages/376.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p376)
 
 ## 377쪽 · 살리온 주식회사
 
@@ -8516,12 +6634,7 @@ Software Engineering Institute Carnegie Mellon University
 
 - Salion Business Link ‑ 공급업체와 고객 간, 공급업체와 하위 공급업체 간의 협업을 확장합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 377쪽](./pages/377.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p377)
 
 ## 378쪽 · Salion의 전문적이지만 중요한 시장 ‑ 1
 
@@ -8531,12 +6644,7 @@ Software Engineering Institute Carnegie Mellon University
 
 —영업 이사, Tier 1 자동차 공급업체
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 378쪽](./pages/378.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p378)
 
 ## 379쪽 · Salion의 전문적이지만 중요한 시장 ‑ 2
 
@@ -8548,12 +6656,7 @@ Software Engineering Institute Carnegie Mellon University
 
 — Tier 1 자동차 공급업체 Salion, Inc.에서 처리하는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 379쪽](./pages/379.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p379)
 
 ## 380쪽 · 변형 ‑ 1
 
@@ -8565,12 +6668,7 @@ Software Engineering Institute Carnegie Mellon University
 
 3.Salion의 공유 하드웨어에서 실행됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 380쪽](./pages/380.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p380)
 
 ## 381쪽 · 변형 ‑ 2
 
@@ -8580,12 +6678,7 @@ Software Engineering Institute Carnegie Mellon University
 
 자동차 산업 무역 그룹은 조직에서 조직으로 정보를 전송하는 데 사용되는 약 120개의 표준 개체를 포함하는 B2B 거래 프레임워크를 정의했습니다. 모든 고객이 120개 개체를 모두 활용하고 싶어하는 것은 아닙니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 381쪽](./pages/381.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p381)
 
 ## 382쪽 · Salion이 제품군을 구축하는 방법
 
@@ -8597,12 +6690,7 @@ Salion은 시장에 진입하면서 처음으로 "표준" 제품을 생산했습
 
 일반 제품: 40개 모듈, 150K SLOC
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 382쪽](./pages/382.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p382)
 
 ## 383쪽 · 사용자 정의와 구성
 
@@ -8624,23 +6712,13 @@ Salion은 다음과 같은 후속 제품을 구축합니다.
 
 - 88개 파일은 변형을 나타냅니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 383쪽](./pages/383.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p383)
 
 ## 384쪽 · 연습 분야 특히 Salion 노력과 밀접하게 연관되어 있습니다.
 
 범위 정의 관련 도메인 이해 프로세스 규율 아키텍처 정의 외부에서 사용 가능한 소프트웨어 사용 도구 지원 시장 분석 고객 인터페이스 관리 운영 측정 및 추적 조직 구조화
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 384쪽](./pages/384.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p384)
 
 ## 385쪽 · Salion의 제품군 장점
 
@@ -8660,34 +6738,19 @@ Salion의 접근 방식은 "어떻게 확장할 예정입니까?"라는 투자�
 
 - Salion의 답변: 아무것도 없습니다. 지금 당장 규모를 확장할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 385쪽](./pages/385.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p385)
 
 ## 386쪽 · 세션 3 요약
 
 Salion의 소프트웨어 제품군 스토리는 반응형 제품군 접근 방식이 미래를 안정적으로 예측할 수 없는 애플리케이션 도메인에서 유연성을 달성하는 방법이라는 것을 처음부터 인식한 작고 민첩한 조직의 스토리입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 386쪽](./pages/386.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p386)
 
 ## 387쪽 · 토론
 
 Cummins, Raytheon(CCT) 및 Salion이 취한 제품군 접근 방식을 비교하고 문제의 조직에 대한 각각의 적절성에 대해 설명합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 387쪽](./pages/387.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/375-387-salion.md#p387)
 
 ## 388쪽 · 소프트웨어 제품군
 
@@ -8703,12 +6766,7 @@ Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 388쪽](./pages/388.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p388)
 
 ## 389쪽 · 세션 4 목표
 
@@ -8719,12 +6777,7 @@ Carnegie Mellon University
 - 샘플 소프트웨어 제품군 실무 패턴 및 사용 방법
 - 현재 소프트웨어 제품군 연습 패턴 모음
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 389쪽](./pages/389.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p389)
 
 ## 390쪽 · 세션 4 목차
 
@@ -8740,12 +6793,7 @@ Carnegie Mellon University
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 390쪽](./pages/390.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p390)
 
 ## 391쪽 · 프레임워크 버전 5.0 필수
 
@@ -8833,12 +6881,7 @@ Carnegie Mellon University
 
 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 391쪽](./pages/391.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p391)
 
 ## 392쪽 · 이를 실현하는 데 도움
 
@@ -8870,12 +6913,7 @@ Carnegie Mellon University
 
 커리큘럼
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 392쪽](./pages/392.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p392)
 
 ## 393쪽 · 패턴이 도움이 될 수 있습니다
 
@@ -8885,12 +6923,7 @@ Carnegie Mellon University
 
 패턴은 분할 정복 접근 방식을 구현하는 데 도움이 됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 393쪽](./pages/393.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p393)
 
 ## 394쪽 · 소프트웨어 제품군 실무 패턴
 
@@ -8910,12 +6943,7 @@ Carnegie Mellon University
 
 솔루션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 394쪽](./pages/394.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p394)
 
 ## 395쪽 · 제품군 연습 패턴이 어떻게 도움이 됩니까?
 
@@ -8931,12 +6959,7 @@ Carnegie Mellon University
 - 복잡성 관리에 도움이 됩니다.
 - 결합하여 복잡한 제품군 솔루션 구축 가능
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 395쪽](./pages/395.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p395)
 
 ## 396쪽 · 세션 3 목차
 
@@ -8952,12 +6975,7 @@ Carnegie Mellon University
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 396쪽](./pages/396.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p396)
 
 ## 397쪽 · 패턴 설명
 
@@ -8968,12 +6986,7 @@ Carnegie Mellon University
 
 - 일관되게 소프트웨어 제품군 실습 패턴을 위한
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 397쪽](./pages/397.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p397)
 
 ## 398쪽 · 템플릿
 
@@ -8989,12 +7002,7 @@ Carnegie Mellon University
 
 결과: 패턴의 이점과 알려진 제한 사항
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 398쪽](./pages/398.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p398)
 
 ## 399쪽 · 패턴 역학에 대한 단어
 
@@ -9008,12 +7016,7 @@ Carnegie Mellon University
 
 연습장 A 연습장 B
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 399쪽](./pages/399.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p399)
 
 ## 400쪽 · 세션 4 목차
 
@@ -9029,12 +7032,7 @@ Carnegie Mellon University
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 400쪽](./pages/400.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p400)
 
 ## 401쪽 · 패턴 구축 대상 ‑ 1
 
@@ -9046,12 +7044,7 @@ Carnegie Mellon University
 
 솔루션: 무엇을 구축할지 결정하려면 제품 영역, 기술 및 시장과 관련된 정보가 필요합니다. 사업적 정당성; 제품군에 포함될 제품 세트를 설명하는 프로세스.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 401쪽](./pages/401.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p401)
 
 ## 402쪽 · 패턴 구축 대상 ‑ 2 What to Build 패턴의
 
@@ -9064,12 +7057,7 @@ Carnegie Mellon University
 
 - 범위 정의
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 402쪽](./pages/402.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p402)
 
 ## 403쪽 · 패턴 구축 대상 ‑ 3
 
@@ -9119,12 +7107,7 @@ Carnegie Mellon University
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 403쪽](./pages/403.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p403)
 
 ## 404쪽 · 패턴 구축 대상 ‑ 4
 
@@ -9142,12 +7125,7 @@ Carnegie Mellon University
 
 결과: What to Build 패턴은 제품군에 무엇이 있는지 파악하는 데 필요한 실습에 대한 핸들을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 404쪽](./pages/404.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p404)
 
 ## 405쪽 · 세션 4 목차
 
@@ -9163,12 +7141,7 @@ Carnegie Mellon University
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 405쪽](./pages/405.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p405)
 
 ## 406쪽 · 공장 패턴 ‑ 1
 
@@ -9186,12 +7159,7 @@ Carnegie Mellon University
 - 규정된 방식으로 핵심 자산으로 제품 구축 제품군 노력을 모니터링하고 경로 수정을 수행하는
 - 제품군 개발 활동을 모니터링하고 과정 수정
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 406쪽](./pages/406.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p406)
 
 ## 407쪽 · 공장 패턴 ‑ 2
 
@@ -9207,12 +7175,7 @@ Carnegie Mellon University
 - 모니터
 - 구축 대상
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 407쪽](./pages/407.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p407)
 
 ## 408쪽 · 공장 패턴 ‑ 3
 
@@ -9242,12 +7205,7 @@ Carnegie Mellon University
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 408쪽](./pages/408.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p408)
 
 ## 409쪽 · 공장 패턴 ‑ 4
 
@@ -9259,12 +7217,7 @@ Carnegie Mellon University
 
 결과: 팩토리 패턴은 제품군 조직의 하향식 뷰이자 분할 정복 전략의 청사진입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 409쪽](./pages/409.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p409)
 
 ## 410쪽 · 세션 4 목차
 
@@ -9280,12 +7233,7 @@ Carnegie Mellon University
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 410쪽](./pages/410.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p410)
 
 ## 411쪽 · 각 자산 패턴 ‑ 1
 
@@ -9297,12 +7245,7 @@ Carnegie Mellon University
 
 패턴 사용자는 개발할 자산을 알고, 자산에 대한 사양이나 기타 필요한 정보를 갖고 있으며, 작업을 완료할 사람이 누구인지 알고 있습니다. 작업을 완료하는 사람은 해당 분야에 대한 지식이 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 411쪽](./pages/411.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p411)
 
 ## 412쪽 · 각 자산 패턴 ‑ 2
 
@@ -9310,12 +7253,7 @@ Carnegie Mellon University
 
 솔루션: 자산은 해당 유형의 자산에 적합한 방식과 적절한 도구를 사용하여 구축되어야 합니다. 자산 구축의 기타 필수 사항(예: 구축 작업 계획, 데이터 수집 및 추적, 첨부 프로세스 개발 및 테스트)을 해결해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 412쪽](./pages/412.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p412)
 
 ## 413쪽 · 각 자산 패턴 ‑ 3 각 자산 패턴의
 
@@ -9329,12 +7267,7 @@ Carnegie Mellon University
 - 형상 관리
 - 측정 및 추적
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 413쪽](./pages/413.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p413)
 
 ## 414쪽 · 각 자산 패턴 ‑ 4
 
@@ -9382,12 +7315,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 414쪽](./pages/414.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p414)
 
 ## 415쪽 · 각 자산 패턴 ‑ 5
 
@@ -9404,12 +7332,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 핵심 자산 개발의 필수 활동을 수행하기 위해 기술 관리 및 소프트웨어 엔지니어링 실무 영역이 어떻게 혼합되어 있는지 보여줍니다.
 - 알려진 자산 책임, 자산 사양 및 필수 지식을 가정합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 415쪽](./pages/415.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p415)
 
 ## 416쪽 · 세션 4 목차
 
@@ -9425,12 +7348,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 416쪽](./pages/416.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/388-416-patterns-assets.md#p416)
 
 ## 417쪽 · 제품 부품 패턴 ‑ 1
 
@@ -9440,12 +7358,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 \* 구축, 구매, 채굴 또는 계약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 417쪽](./pages/417.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p417)
 
 ## 418쪽 · 제품 부품 패턴 ‑ 2
 
@@ -9453,12 +7366,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 솔루션: 제품 부품에 관심이 있는 핵심 자산은 제품군 요구 사항, 제품군 아키텍처, 구성 요소 및 해당 테스트 관련 아티팩트입니다. 이러한 각 핵심 자산에는 제품 구성에 어떻게 사용될 것인지 설명하는 첨부된 프로세스가 갖춰져야 합니다. 각 구성 요소에 가장 적합한 소스를 결정해야 합니다. 개별 구성요소는 사내에서 구축할 수도 있고, 조직이 이미 보유하고 있는 것에서 채굴할 수도 있고, 상업적으로 이용 가능한 경우 구매하거나, 다른 사람에게 계약을 맺어 구축할 수도 있습니다. 각 핵심 자산을 테스트해야 하며, 핵심 자산 제품군을 통합하고 테스트해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 418쪽](./pages/418.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p418)
 
 ## 419쪽 · 제품 부품 패턴 ‑ 3
 
@@ -9481,12 +7389,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 소프트웨어 시스템 통합
 - 테스트
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 419쪽](./pages/419.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p419)
 
 ## 420쪽 · 제품 부품 패턴 ‑ 4
 
@@ -9538,12 +7441,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 데이터 흐름
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 420쪽](./pages/420.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p420)
 
 ## 421쪽 · 제품 부품 패턴 ‑ 5
 
@@ -9559,12 +7457,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 불모지 패턴
 - 경작지 패턴 결과: 제품 부품 패턴은 제품 부품을 설계하고 제공하는 관행을 함께 연결합니다. 이는 제품군의 범위를 알고 있고 핵심 자산 개발에 대한 책임을 명시했다는 가정 하에 핵심 자산 개발을 위한 로드맵을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 421쪽](./pages/421.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p421)
 
 ## 422쪽 · 세션 4 목차
 
@@ -9580,12 +7473,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 422쪽](./pages/422.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p422)
 
 ## 423쪽 · 제품 빌더 패턴 ‑ 1
 
@@ -9597,12 +7485,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 솔루션: 제품군의 인스턴스를 생성하기 위해 확립된 생산 능력을 사용하여 생산 계획을 따릅니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 423쪽](./pages/423.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p423)
 
 ## 424쪽 · 제품 빌더 패턴 ‑ 2
 
@@ -9615,12 +7498,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 테스트
 - 소프트웨어 시스템 통합
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 424쪽](./pages/424.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p424)
 
 ## 425쪽 · 제품 빌더 패턴 ‑ 3
 
@@ -9650,12 +7528,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 425쪽](./pages/425.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p425)
 
 ## 426쪽 · 제품 빌더 패턴 ‑ 4
 
@@ -9676,12 +7549,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 기존 자산 기반
 - 지식이 풍부한 제품 개발자
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 426쪽](./pages/426.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p426)
 
 ## 427쪽 · 세션 4 목차
 
@@ -9697,12 +7565,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 427쪽](./pages/427.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p427)
 
 ## 428쪽 · 조립 라인 패턴 ‑ 1
 
@@ -9714,12 +7577,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 
 솔루션: 조립 라인은 핵심 자산 부품에서 제품을 조립하는 방법을 지시하고 사용할 자산 버전과 제품을 찾을 수 있는 위치, 조립 일정, 도구 및 활동 조정을 지정합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 428쪽](./pages/428.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p428)
 
 ## 429쪽 · 조립 라인 패턴 ‑ 2 조립 라인 패턴의
 
@@ -9732,12 +7590,7 @@ PA\* = 자산 개발 사례(예: 아키텍처에 대한 "아키텍처 정의", �
 - 기술 계획
 - 조직 계획
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 429쪽](./pages/429.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p429)
 
 ## 430쪽 · 조립 라인 패턴 ‑ 3
 
@@ -9779,12 +7632,7 @@ CM
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 430쪽](./pages/430.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p430)
 
 ## 431쪽 · 조립 라인 패턴 ‑ 4
 
@@ -9798,12 +7646,7 @@ CM
 
 결과: 조립 라인 패턴은 핵심 자산을 일상적이고 효율적으로 사용하는 데 필요한 관행에 대한 핸들을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 431쪽](./pages/431.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p431)
 
 ## 432쪽 · 세션 4 목차
 
@@ -9819,12 +7662,7 @@ CM
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 432쪽](./pages/432.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p432)
 
 ## 433쪽 · 프로세스 패턴 ‑ 1
 
@@ -9836,12 +7674,7 @@ CM
 
 솔루션: 소프트웨어 제품군 접근 방식에는 다양한 활동을 수행하는 프로세스가 필요하므로 이러한 활동이 정기적으로 수행되고 조화롭게 운영되는 하나 이상의 팀이 예측 가능한 결과를 얻을 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 433쪽](./pages/433.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p433)
 
 ## 434쪽 · 프로세스 패턴 ‑ 2
 
@@ -9860,12 +7693,7 @@ CM
 - 기술 계획
 - 기술 위험 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 434쪽](./pages/434.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p434)
 
 ## 435쪽 · 프로세스 패턴 ‑ 3
 
@@ -9909,12 +7737,7 @@ CM
 
 \* 각 자산에 대해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 435쪽](./pages/435.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p435)
 
 ## 436쪽 · 프로세스 패턴 ‑ 4
 
@@ -9926,12 +7749,7 @@ CM
 
 결과: 프로세스 패턴은 제품군 운영을 지원하는 데 필요한 빌딩 블록 패턴입니다. 조립라인의 비계입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 436쪽](./pages/436.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p436)
 
 ## 437쪽 · 세션 4 목차
 
@@ -9947,16 +7765,11 @@ CM
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 437쪽](./pages/437.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p437)
 
 ## 438쪽 · 콜드 스타트 패턴 ‑ 1
 
-이름: 콜드 스타트   패턴은 조직이 처음으로 소프트웨어 제품군을 출시할 때 사용해야 합니다.
+이름: 콜드 스타트 패턴은 조직이 처음으로 소프트웨어 제품군을 출시할 때 사용해야 합니다.
 
 컨텍스트: 한 조직이 첫 번째 소프트웨어 제품군을 출시합니다.
 
@@ -9964,12 +7777,7 @@ CM
 
 솔루션: 책임자는 자금 조달, 직원 확보, 교육 제공, 고객 준비, 공급업체 준비, 운영 개념 개발, 필수 계획 수립 등의 노력을 시작해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 438쪽](./pages/438.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p438)
 
 ## 439쪽 · 콜드 스타트 패턴 ‑ 2 Cold Start 패턴의
 
@@ -9986,12 +7794,7 @@ CM
 - 조직 구조화
 - 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 439쪽](./pages/439.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p439)
 
 ## 440쪽 · 콜드 스타트 패턴 ‑ 3
 
@@ -10021,12 +7824,7 @@ CM
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 440쪽](./pages/440.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p440)
 
 ## 441쪽 · 콜드 스타트 패턴 ‑ 4
 
@@ -10042,14 +7840,9 @@ CM
 
 결과: 콜드 스타트 패턴은 제품군 접근 방식을 새로 선택한 관리자에게 매우 유용합니다.
 
-콜드 스타트   패턴은 패턴 사용자의 권위, 헌신 및 조직 기술에 의존합니다.
+콜드 스타트 패턴은 패턴 사용자의 권위, 헌신 및 조직 기술에 의존합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 441쪽](./pages/441.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p441)
 
 ## 442쪽 · 세션 4 목차
 
@@ -10065,12 +7858,7 @@ CM
 
 - 콜드 스타트 모션 중인 패턴 컬렉션
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 442쪽](./pages/442.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p442)
 
 ## 443쪽 · 패턴 컬렉션 정보
 
@@ -10080,12 +7868,7 @@ CM
 
 일부 패턴 간에는 관계가 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 443쪽](./pages/443.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p443)
 
 ## 444쪽 · 현재 패턴 세트
 
@@ -10131,12 +7914,7 @@ CM
 
 분석 강제 행진
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 444쪽](./pages/444.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p444)
 
 ## 445쪽 · 패턴 적용 범위
 
@@ -10146,12 +7924,7 @@ CM
 
 모든 실무 영역은 소프트웨어 제품군을 실제로 숙달하는 데 필수적입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 445쪽](./pages/445.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p445)
 
 ## 446쪽 · 세션 4 요약
 
@@ -10161,23 +7934,13 @@ CM
 
 제품군 실무 패턴을 통해 제품군으로의 전환을 더욱 관리하기 쉽게 만듭니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 446쪽](./pages/446.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p446)
 
 ## 447쪽 · 연습 2
 
 사례 연구를 빌드 대상 패턴과 연결합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 447쪽](./pages/447.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/417-447-patterns-production.md#p447)
 
 ## 448쪽 · 소프트웨어 제품군
 
@@ -10187,12 +7950,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 448쪽](./pages/448.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p448)
 
 ## 449쪽 · 세션 4 목표
 
@@ -10203,12 +7961,7 @@ Software Engineering Institute Carnegie Mellon University
 
 SM 제품군 기술 프로브 및 PLTP는 Carnegie Mellon University의 서비스 마크입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 449쪽](./pages/449.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p449)
 
 ## 450쪽 · 세션 4 목차
 
@@ -10222,12 +7975,7 @@ PLTP 면접 질문
 
 기타 진단
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 450쪽](./pages/450.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p450)
 
 ## 451쪽 · 이를 실현하는 데 도움
 
@@ -10263,12 +8011,7 @@ PLTP 면접 질문
 
 커리큘럼
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 451쪽](./pages/451.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p451)
 
 ## 452쪽 · 편도 시작 방법
 
@@ -10285,12 +8028,7 @@ PLTP 면접 질문
 
 소프트웨어 제품군 실무을 위한 SM 프레임워크는 Carnegie Mellon University의 서비스 마크입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 452쪽](./pages/452.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p452)
 
 ## 453쪽 · PLTP(제품군 기술 프로브)란 무엇입니까?
 
@@ -10300,23 +8038,13 @@ PLTP는 조직의 소프트웨어 제품군 접근 방식 채택 준비 또는 �
 
 - 29개 실무분야는 데이터 수집 및 분석의 기초입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 453쪽](./pages/453.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p453)
 
 ## 454쪽 · 프레임워크 및 제품군 기술 프로브(PLTP)
 
 제품군 기술 프로브는 조직의 관행을 프레임워크의 실무 영역과 비교합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 454쪽](./pages/454.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p454)
 
 ## 455쪽 · PLTP의 실무 영역 적용
 
@@ -10336,12 +8064,7 @@ PLTP
 
 질문
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 455쪽](./pages/455.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p455)
 
 ## 456쪽 · PLTP 결과
 
@@ -10352,12 +8075,7 @@ PLTP
 
 조사 결과는 조직이 제품군 성공을 더욱 효과적으로 달성할 수 있도록 한다는 목표를 가진 실행 계획을 개발하는 데 사용될 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 456쪽](./pages/456.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p456)
 
 ## 457쪽 · PLTP 적용 가능성
 
@@ -10366,12 +8084,7 @@ PLTP
 - 소프트웨어 제품군 접근 방식 채택을 고려하고 있습니다.
 - 이미 소프트웨어 제품군 접근 방식을 시작했습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 457쪽](./pages/457.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p457)
 
 ## 458쪽 · PLTP를 수행하는 이유는 무엇입니까?
 
@@ -10391,12 +8104,7 @@ PLTP
 
 진행 중인 제품군 개발 활동의 진행 상황을 측정합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 458쪽](./pages/458.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p458)
 
 ## 459쪽 · PLTP 기반
 
@@ -10411,12 +8119,7 @@ PLTP
 
 - SEI 프레임워크
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 459쪽](./pages/459.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p459)
 
 ## 460쪽 · 세션 4 목차
 
@@ -10430,12 +8133,7 @@ PLTP 면접 질문
 
 기타 진단
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 460쪽](./pages/460.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p460)
 
 ## 461쪽 · 참가자는 누구입니까?
 
@@ -10457,12 +8155,7 @@ PLTP 면접 질문
 
 제품군의 이해관계자
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 461쪽](./pages/461.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p461)
 
 ## 462쪽 · 세션 4 목차
 
@@ -10476,12 +8169,7 @@ PLTP 면접 질문
 
 기타 진단
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 462쪽](./pages/462.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p462)
 
 ## 463쪽 · PLTP는 어떻게 실행됩니까?
 
@@ -10504,12 +8192,7 @@ PLTP 면접 질문
 
 - 옵션: 맞춤형 지원 제품군 노력에 대한
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 463쪽](./pages/463.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p463)
 
 ## 464쪽 · 예비 단계
 
@@ -10525,12 +8208,7 @@ PLTP 면접 질문
 - 스크립트 인터뷰 질문
 - 물류 준비 –시설 –날짜 –일정 –접점
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 464쪽](./pages/464.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p464)
 
 ## 465쪽 · 예비 단계 회의 주제
 
@@ -10550,12 +8228,7 @@ PLTP 컨텍스트
 
 문서 컨텍스트
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 465쪽](./pages/465.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p465)
 
 ## 466쪽 · 기술 프로브: 데이터 수집 ‑ 1
 
@@ -10568,12 +8241,7 @@ PLTP 컨텍스트
 
 –PLTP의 예비 단계를 기반으로 스크립트 작성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 466쪽](./pages/466.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p466)
 
 ## 467쪽 · 기술 프로브: 데이터 수집 ‑ 2
 
@@ -10593,12 +8261,7 @@ PLTP 컨텍스트
 - 내부 고객
 - 지원 그룹(품질 보증, 구성 관리, 도구 지원, 프로세스 그룹)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 467쪽](./pages/467.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p467)
 
 ## 468쪽 · 기술 프로브: 데이터 통합 및 분석
 
@@ -10609,12 +8272,7 @@ PLTP 팀
 
 조직의 제품군 개발 활동
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 468쪽](./pages/468.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p468)
 
 ## 469쪽 · 기술 프로브: 보고
 
@@ -10623,12 +8281,7 @@ PLTP 팀은 최종 프레젠테이션에서 결과를 공개합니다. 기술 �
 - 배송됩니다.
 - 조직 후원자가 지정한 청중에게
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 469쪽](./pages/469.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p469)
 
 ## 470쪽 · 후속 단계
 
@@ -10638,12 +8291,7 @@ PLTP 팀은 최종 프레젠테이션에서 결과를 공개합니다. 기술 �
 
 실행 계획의 특정 영역에 대한 맞춤형 지원(선택 사항)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 470쪽](./pages/470.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p470)
 
 ## 471쪽 · PLTP 최종 보고서 내용
 
@@ -10667,12 +8315,7 @@ PLTP 팀은 최종 프레젠테이션에서 결과를 공개합니다. 기술 �
 
 - 29개 실무 영역 전체에 대한 결과와 논의
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 471쪽](./pages/471.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p471)
 
 ## 472쪽 · PLTP에서 소프트웨어 제품군 실무 패턴 사용
 
@@ -10685,12 +8328,7 @@ PLTP 팀은 최종 프레젠테이션에서 결과를 공개합니다. 기술 �
 - 패키징 및 결과 우선 순위 지정
 - 패키징 및 조치 과정의 우선순위 지정
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 472쪽](./pages/472.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p472)
 
 ## 473쪽 · 세션 4 목차
 
@@ -10704,12 +8342,7 @@ PLTP 면접 질문
 
 기타 진단
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 473쪽](./pages/473.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p473)
 
 ## 474쪽 · 실무 영역 문제 예시 ‑ 1
 
@@ -10727,12 +8360,7 @@ PLTP 면접 질문
 
 - ⋯ (이전과 동일)
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 474쪽](./pages/474.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p474)
 
 ## 475쪽 · 실무 영역 문제 예시 ‑ 2
 
@@ -10747,12 +8375,7 @@ PLTP 면접 질문
 
 - 요구 사항 변경 요구 사항 변경 사항에 대한 –통신 –관련 핵심 자산에 대한 요구사항 추적성
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 475쪽](./pages/475.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p475)
 
 ## 476쪽 · 실무 영역 문제 예시 ‑ 3
 
@@ -10765,12 +8388,7 @@ PLTP 면접 질문
 
 - 요구 사항은 설계자와 구성 요소 개발자에게 어떻게 전달됩니까?
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 476쪽](./pages/476.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p476)
 
 ## 477쪽 · 세션 4 목차
 
@@ -10784,12 +8402,7 @@ PLTP 면접 질문
 
 기타 진단
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 477쪽](./pages/477.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p477)
 
 ## 478쪽 · 기타 제품군 진단
 
@@ -10803,12 +8416,7 @@ Bosch 제품군 잠재력 분석 \[Fritsch 2004a\]
 
 SM 제품군 Quick Look 및 PLQL은 Carnegie Mellon University의 서비스 마크입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 478쪽](./pages/478.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p478)
 
 ## 479쪽 · 세션 5 요약
 
@@ -10824,12 +8432,7 @@ PLTP 결과에는 제품군 개발 활동과 관련된 조직의 강점과 과�
 
 제품군 실무 패턴은 PLTP에서 사용됩니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 479쪽](./pages/479.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/448-479-technical-probe.md#p479)
 
 ## 480쪽 · 소프트웨어 제품군
 
@@ -10839,23 +8442,13 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 480쪽](./pages/480.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p480)
 
 ## 481쪽 · 세션 6 목표
 
 이 세션에서는 참가자들에게 제품군 채택 및 진행 상황을 계획하고 추적하는 데 사용할 수 있는 제품군 채택 로드맵을 소개합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 481쪽](./pages/481.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p481)
 
 ## 482쪽 · 세션 6 목차
 
@@ -10863,12 +8456,7 @@ Software Engineering Institute Carnegie Mellon University
 
 채택 팩토리 패턴
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 482쪽](./pages/482.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p482)
 
 ## 483쪽 · 제품군 채택 지원
 
@@ -10882,12 +8470,7 @@ Software Engineering Institute Carnegie Mellon University
 
 팩토리 패턴은 이러한 로드맵의 기초 역할을 할 수 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 483쪽](./pages/483.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p483)
 
 ## 484쪽 · 세션 6 목차
 
@@ -10895,12 +8478,7 @@ Software Engineering Institute Carnegie Mellon University
 
 채택 팩토리 패턴
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 484쪽](./pages/484.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p484)
 
 ## 485쪽 · 팩토리 패턴 재검토
 
@@ -10930,12 +8508,7 @@ Software Engineering Institute Carnegie Mellon University
 
 동적 구조
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 485쪽](./pages/485.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p485)
 
 ## 486쪽 · 채택을 위한 변형
 
@@ -10951,12 +8524,7 @@ Software Engineering Institute Carnegie Mellon University
 - '프로세스 규율' 실무 영역이 별도 요소로 추가되었습니다.
 - 다양한 관점이나 관점이 만들어졌습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 486쪽](./pages/486.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p486)
 
 ## 487쪽 · 채택 팩토리 패턴
 
@@ -10986,12 +8554,7 @@ Software Engineering Institute Carnegie Mellon University
 
 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 487쪽](./pages/487.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p487)
 
 ## 488쪽 · 채택 단계 보기
 
@@ -11031,12 +8594,7 @@ Software Engineering Institute Carnegie Mellon University
 
 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 488쪽](./pages/488.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p488)
 
 ## 489쪽 · 초점 영역 보기
 
@@ -11074,12 +8632,7 @@ Software Engineering Institute Carnegie Mellon University
 
 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 489쪽](./pages/489.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p489)
 
 ## 490쪽 · 위상 및 초점 영역 보기
 
@@ -11127,12 +8680,7 @@ Software Engineering Institute Carnegie Mellon University
 
 지원
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 490쪽](./pages/490.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p490)
 
 ## 491쪽 · 업무분야 보기
 
@@ -11209,12 +8757,7 @@ Software Engineering Institute Carnegie Mellon University
 - 인수 전략 개발
 - 훈련
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 491쪽](./pages/491.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p491)
 
 ## 492쪽 · Adoption Factory 패턴의 활용 ‑ 1
 
@@ -11227,12 +8770,7 @@ Adoption Factory 패턴을 로드맵으로 사용하려면
 
 Adoption Factory 패턴에는 "역할" 및 "출력" 보기도 있습니다. 채택 팩토리 패턴을 사용하는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 492쪽](./pages/492.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p492)
 
 ## 493쪽 · Adoption Factory 패턴의 활용 ‑ 2
 
@@ -11247,23 +8785,13 @@ Adoption Factory 패턴에는 "역할" 및 "출력" 보기도 있습니다. 채�
 - 로드맵은 조직 변경 메커니즘을 다루지 않습니다.
 - 로드맵은 조직별 세부 사항 및 상황에 맞게 조정되어야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 493쪽](./pages/493.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p493)
 
 ## 494쪽 · 를 참조하세요.
 
 Northrop: 소프트웨어 제품군 채택 로드맵 \[Northrop 2004a\]
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 494쪽](./pages/494.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p494)
 
 ## 495쪽 · 세션 6 요약
 
@@ -11271,12 +8799,7 @@ Northrop: 소프트웨어 제품군 채택 로드맵 \[Northrop 2004a\]
 
 Adoption Factory 패턴이라고 하는 Factory 패턴의 변형은 제품군 채택을 계획하고 추적하는 데 사용할 수 있는 유용한 제품군 채택 로드맵을 제공합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 495쪽](./pages/495.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/480-495-adoption-roadmap.md#p495)
 
 ## 496쪽 · 소프트웨어 제품군
 
@@ -11286,12 +8809,7 @@ Software Engineering Institute Carnegie Mellon University
 
 피츠버그, 펜실베이니아주 15213
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 496쪽](./pages/496.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p496)
 
 ## 497쪽 · 코스 구조
 
@@ -11305,23 +8823,13 @@ Software Engineering Institute Carnegie Mellon University
 
 요약
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 497쪽](./pages/497.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p497)
 
 ## 498쪽 · 소프트웨어 제품군이란 무엇인가?
 
 소프트웨어 제품군은 공통으로 관리되는 기능 집합을 공유하고 특정 시장 부문이나 임무의 구체적인 요구를 충족하며, 공통 핵심 자산을 바탕으로 정해진 방식에 따라 개발되는 소프트웨어 집약적 시스템들의 집합입니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 498쪽](./pages/498.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p498)
 
 ## 499쪽 · 간단히 말해서
 
@@ -11349,12 +8857,7 @@ Software Engineering Institute Carnegie Mellon University
 
 조직 관리
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 499쪽](./pages/499.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p499)
 
 ## 500쪽 · 이를 실현하는 데 도움
 
@@ -11386,12 +8889,7 @@ Software Engineering Institute Carnegie Mellon University
 
 커리큘럼
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 500쪽](./pages/500.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p500)
 
 ## 501쪽 · SEI 소프트웨어 제품군 커리큘럼
 
@@ -11411,42 +8909,37 @@ PLTP
 
 소프트웨어 외부에서 사용 가능한 소프트웨어를 사용하는 제품군
 
-
+✓
 
 채택 소프트웨어 제품군
 
 개발 중 소프트웨어 제품군
 
-  
+✓ ✓ ✓
 
-  
+✓ ✓ ✓
 
 PLTP 팀 교육
 
-
+✓
 
-
+✓
 
-
+✓
 
-
+✓
 
 PLTP 리더 교육
 
 PLTP 리드 관찰
 
- 
+✓ ✓
 
- : 필수 과정 인증서를 받으려면
+: 필수 과정 인증서를 받으려면
 
 인증서를 받기 위해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 501쪽](./pages/501.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p501)
 
 ## 502쪽 · SEI 소프트웨어 제품군 커리큘럼
 
@@ -11466,44 +8959,39 @@ PLTP
 
 소프트웨어 외부에서 사용 가능한 소프트웨어를 사용하는 제품군
 
-
+✓
 
-
+✓
 
 채택 소프트웨어 제품군
 
 개발 중 소프트웨어 제품군
 
-  
+✓ ✓ ✓
 
-  
+✓ ✓ ✓
 
 PLTP 팀 교육
 
-
+✓
 
-
+✓
 
-
+✓
 
-
+✓
 
 PLTP 리더 교육
 
 PLTP 리드 관찰
 
- 
+✓ ✓
 
- : 필수 과정 인증서를 받으려면
+: 필수 과정 인증서를 받으려면
 
 인증서를 받기 위해
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 502쪽](./pages/502.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p502)
 
 ## 503쪽 · 전체 그림
 
@@ -11537,12 +9025,7 @@ PLTP 리드 관찰
 
 채택 공장
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 503쪽](./pages/503.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p503)
 
 ## 504쪽 · 소프트웨어 제품군 재사용의 차이점은 무엇입니까?
 
@@ -11556,12 +9039,7 @@ PLTP 리드 관찰
 
 공정 및 제품 연결 성공적인 제품군의 중심에 있는
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 504쪽](./pages/504.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p504)
 
 ## 505쪽 · 성공적인 제품군의 중심
 
@@ -11579,12 +9057,7 @@ PLTP 리드 관찰
 
 단일 개체로서 제품군에 대한 충성도
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 505쪽](./pages/505.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p505)
 
 ## 506쪽 · 소프트웨어 제품군에 대한 진실
 
@@ -11597,12 +9070,7 @@ PLTP 리드 관찰
 - 조직 구조 및 인력
 - 비즈니스 및 인수 접근 방식 이며 소프트웨어 아키텍처 중심 접근 방식을 수용해야 합니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 506쪽](./pages/506.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p506)
 
 ## 507쪽 · 제품군 채택 최종 단계
 
@@ -11614,12 +9082,7 @@ PLTP 리드 관찰
 - 비즈니스 목표를 달성하는 방식으로 해당 자산 기반에서 제품을 개발합니다.
 - 제품군 관행을 제도화하기 위한 준비를 갖추고 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 507쪽](./pages/507.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p507)
 
 ## 508쪽 · 도입 및 제도화
 
@@ -11635,12 +9098,7 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 
 이제 많은 조직이 소프트웨어 제품군 접근 방식을 사용하여 비즈니스 목표를 훌륭하게 달성하고 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 508쪽](./pages/508.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p508)
 
 ## 509쪽 · 소프트웨어 제품군의 광범위한 사용
 
@@ -11678,12 +9136,7 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 
 - 대용량 저장 장치
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 509쪽](./pages/509.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p509)
 
 ## 510쪽 · 때가 됐다
 
@@ -11701,12 +9154,7 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 
 가능한 중요한 이점에 대한 인식이 높아지고 있습니다.
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 510쪽](./pages/510.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p510)
 
 ## 511쪽 · SEI 기여 요약
 
@@ -11756,12 +9204,7 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 
 - 예측 지원 구성요소 기술
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 511쪽](./pages/511.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p511)
 
 ## 512쪽 · 새로운 도전과 SEI 연구
 
@@ -11777,12 +9220,7 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 - 예측 가능한 어셈블리
 - 초대형 시스템 우리의 연구: 새로운 기술을 활용하고 새로운 상황을 제공하기 위해 소프트웨어 제품군 개념을 적용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 512쪽](./pages/512.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p512)
 
 ## 513쪽 · 마무리
 
@@ -11800,9 +9238,4 @@ SEI와 다른 사람들은 관행을 성문화하고, 사례 연구를 작성하
 
 사업 성과로 이어지는 소프트웨어 재사용
 
-<details>
-<summary>페이지 이미지</summary>
-
-![한국어 번역 PDF 513쪽](./pages/513.webp)
-
-</details>
+[슬라이드와 도표 보기](./preview/496-513-review.md#p513)
